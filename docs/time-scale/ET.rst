@@ -32,7 +32,7 @@ Road vehicles (automated and human)
 Scenario type
 ~~~~~~~~~~~~~
 
-Any scenario with a conflict area (containing a potential intersection point
+Any scenario with a conflict area (containing a potential intersection point)
 
 Inputs
 ~~~~~~
