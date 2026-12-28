@@ -63,7 +63,7 @@ Depends on reliability of TTZ, but with the advantage of being robust against 'j
 Validity
 ~~~~~~~~
 
-High if all assumptions hold, due to consideration of severity and probability, but dependent on validity of TTZ and :math:`v_\mathit{imp}`; no empirical analysis available
+High if all assumptions hold, due to consideration of severity and probability, but dependent on validity of TTZ and :math:`s_\mathit{imp}`; no empirical analysis available
 
 Sensitivity
 ~~~~~~~~~~~
@@ -78,4 +78,4 @@ Medium, as prediction model does not consider reactive behavior of participants 
 Prediction model
 ~~~~~~~~~~~~~~~~
 
-Same as TTA
+Same as TTZ
