@@ -1,0 +1,51 @@
+/* The property table is wide and long, so it scrolls in its own box while the
+   header row and the metric names stay visible. */
+[role="main"] .table-wrapper.container:has(> table.property-table) {
+  max-height: 85vh;
+  overflow: auto;
+  /* Otherwise scrolled cells show through next to the pinned row and column. */
+  padding: 0;
+}
+
+/* Let the page with the table use the full width of the window. */
+.main:has(table.property-table),
+.content:has(table.property-table) {
+  flex: 1;
+  min-width: 0;
+}
+
+table.property-table {
+  border-collapse: separate;
+  border-spacing: 0;
+  font-size: 0.8rem;
+}
+
+table.property-table > thead > tr > th,
+table.property-table > tbody > tr > td {
+  min-width: 11rem;
+  max-width: 18rem;
+  vertical-align: top;
+  overflow-wrap: break-word;
+}
+
+table.property-table td p {
+  margin: 0 0 0.25rem;
+}
+
+table.property-table > thead > tr > th {
+  position: sticky;
+  top: 0;
+  z-index: 2;
+  background: var(--color-table-header-background);
+}
+
+table.property-table > * > tr > :first-child {
+  position: sticky;
+  left: 0;
+  z-index: 1;
+  background: var(--color-background-secondary);
+}
+
+table.property-table > thead > tr > :first-child {
+  z-index: 3;
+}
