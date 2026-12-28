@@ -51,7 +51,7 @@ Intersecting predicted paths for a significant time span in the scenario
 Inputs
 ~~~~~~
 
-Static/dynamic objects and their state (pose, shape, etc.) at time $t$, other quantities for the underlying model (e.g. driver age or road condition)
+Static/dynamic objects and their state (pose, shape, etc.) at time :math:`t`, other quantities for the underlying model (e.g. driver age or road condition)
 
 Output scale
 ~~~~~~~~~~~~
