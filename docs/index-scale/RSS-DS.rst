@@ -24,7 +24,7 @@ Note that RSS has been shown to not consider certain edge cases, e.g. during bra
 
 An extension of RSS-DS measures the temporal extent to which the ego was not able to mitigate the dangerous situation [Jesenski2020]_.
 In accident research, a similar concept of classifying situations as safe and unsafe depending on longitudinal stopping distances was introduced as the Stopping Distance Index (SDI) [Oh2006]_.
-In turn, the SDI is partially based on the idea of the Potential Index for Collision with Urgen Deceleration (PICUD) [Uno2002]_, both comparing the stopping distances of the lead and following vehicle under emergency braking.
+In turn, the SDI is partially based on the idea of the Potential Index for Collision with Urgent Deceleration (PICUD) [Uno2002]_, both comparing the stopping distances of the lead and following vehicle under emergency braking.
 
 Properties
 ----------
@@ -62,7 +62,7 @@ Output scale
 Reliability
 ~~~~~~~~~~~
 
-Medium, the nominal nature of the metric's scale can lead to fluctuations if vehicles exist close the boundaries of the safe distancesMedium, the nominal nature of the metric's scale can lead to fluctuations if vehicles exist close the boundaries of the safe distances
+Medium, the nominal nature of the metric's scale can lead to fluctuations if vehicles exist close the boundaries of the safe distances
 
 Validity
 ~~~~~~~~
