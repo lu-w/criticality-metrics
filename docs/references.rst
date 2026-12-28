@@ -68,6 +68,7 @@ References
 .. [Shelby2011] S\. G. Shelby, “Delta-V as a measure of traffic conflict severity,” in 3rd International Conference on Road Safety and Simulation, pp. 14–16, 2011.
 .. [StAubin2015] P\. St-Aubin, N. Saunier, and L. F. Miranda-Moreno, “Comparison of various time-to-collision prediction and aggregation methods for surrogate safety analysis,” in TRB 94th Annual Meeting Compendium of Papers, Transportation Research Board, 2015.
 .. [Stellet2016] J\. E. Stellet, P. Vogt, J. Schumacher, W. Branz, and J. M. Zöllner, “Analytical derivation of performance bounds of autonomous emergency brake systems,” in 2016 IEEE Intelligent Vehicles Symposium (IV), pp. 220–226, IEEE, 2016.
+.. [Tak2015] S\. Tak, S. Kim, and H. Yeo, “Development of a deceleration-based surrogate safety measure for rear-end collision risk,” IEEE Transactions on Intelligent Transportation Systems, vol. 16, no. 5, pp. 2435–2445, 2015.
 .. [Tamke2011] A\. Tamke, T. Dang, and G. Breuel, “A flexible method for criticality assessment in driver assistance systems,” in 2011 IEEE Intelligent Vehicles Symposium (IV), pp. 697–702, IEEE, June 2011.
 .. [Tsukaguchi1987] H\. Tsukaguchi and M. Mori, “Occupancy indices and its application to planning of residential streets,” Doboku Gakkai Ronbunshu, vol. 1987, no. 383, pp. 141–144, 1987.
 .. [UNECE157] “UN Regulation No 157 – Uniform provisions concerning the approval of vehicles with regards to Automated Lane Keeping Systems [2021/389],” regulation, UN, Geneva, Switzerland, Mar. 2021.
