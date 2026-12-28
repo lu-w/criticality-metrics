@@ -4,7 +4,7 @@ Potential Functions as Superposition of Scoring Functions (PF)
 Description
 -----------
 
-The general concept of the PF metric is to define a potential function for each static or dynamic object considered by the metric [Wolf2018]_.
+The general concept of the PF metric is to define a potential function for each static or dynamic object considered by the metric [Wolf2008]_.
 This includes potentials for lane markings, the road geometry, other vehicles, or, in more urban areas, pedestrians and bicyclists.
 Once a potential function for each object in the scene, denoted by :math:`U_i(A, S)`, is chosen, one can apply e.g. gradient descent for a given scene :math:`S` to the combined potential function :math:`U(A, S) = U_1(A, S) + \dots + U_k(A, S)`, where :math:`A` is an actor and :math:`k` denotes the number of objects.
 A simple example of how to evaluate this metric for an actor :math:`A_1` and a given scene :math:`S'` is by inserting the values into :math:`U`, i.e.
@@ -59,7 +59,7 @@ Largely depends on the used potential functions
 Validity
 ~~~~~~~~
 
-Largely depends on the used potential functions; no empirical analysis identified
+No evidence for the general concept, largely depends on the used potential functions; a related approach, the Probabilistic Driving Risk Field, has been evaluated on naturalistic driving data [Lu2021]_
 
 Sensitivity
 ~~~~~~~~~~~

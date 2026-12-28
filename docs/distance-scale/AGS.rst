@@ -23,7 +23,7 @@ Their analysis shows that the accepted gap is a highly complex model depending o
 Furthermore, to the authors' knowledge, the formulation of the AGS has not yet been generalized and is bound to specific situations.
 
 Alhajyaseen et al. studied the accepted gap resp. lag size for a left-turn traffic situation and empirically developed a probabilistic model using Cumulative Weibull distributions [Alhajyaseen2013]_.
-The natural link between the accepted gap size and the Time To Arrival has been studied by Petzoldt [Petzold2014]_.
+The natural link between the accepted gap size and the Time To Arrival has been studied by Petzoldt [Petzoldt2014]_.
 
 Properties
 ----------
