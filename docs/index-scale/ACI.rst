@@ -56,7 +56,7 @@ Output scale
 Reliability
 ~~~~~~~~~~~
 
-Depends strongly on employed $a_\mathit{min}$ model, reaction time model, and determination of probabilities
+Depends strongly on employed :math:`a_\mathit{min}` model, reaction time model, and determination of probabilities
 
 Validity
 ~~~~~~~~
