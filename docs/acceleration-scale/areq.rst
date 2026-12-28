@@ -1,3 +1,5 @@
+.. title:: Required Acceleration (a_req)
+
 Required Acceleration (:math:`{a}_{\mathit{req}}`)
 ==================================================
 
@@ -10,7 +12,7 @@ Based on :math:`{a}_{\mathit{long,req}}` and :math:`{a}_{\mathit{lat,req}}`, the
 		{a}_{\mathit{req}}(A_1, A_2, t) = \sqrt{{a}_{\mathit{long,req}}(A_1, A_2, t)^2 + {a}_{\mathit{lat,req}}(A_1, A_2, t)^2}\,.
 
 More complex aggregates might also take into account the maximally available acceleration in each direction by incorporating the coefficient of friction :math:`\mu`.
-Also, let us mention the :math:`{a}_{\mathit{req,cond}}` [neurohr2021criticality]_ which combines :math:`{a}_{\mathit{req}}` and SPrET for the analysis of urban intersection scenarios:
+Also, let us mention the :math:`{a}_{\mathit{req,cond}}` [Neurohr2021]_ which combines :math:`{a}_{\mathit{req}}` and SPrET for the analysis of urban intersection scenarios:
 
 .. math::
 	{a}_{\mathit{req,cond}}(A_1,A_2,t)  =  \begin{cases}
