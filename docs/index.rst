@@ -17,6 +17,11 @@ Definitions of the properties are given in the reference.
 .. note::
   Please note that when applying one or multiple of the described metrics in a practical, concrete setting, a detailed analysis of the specific application at hand is mandatory.
 
+.. admonition:: Use of AI-based tools
+
+  The original content of this website was created manually and curated extensively by the authors, without any involvement of AI-based tools.
+  AI-based tools are used for maintaining the website, but every change is manually verified by one of the authors.
+
 Abbreviations
 ~~~~~~~~~~~~~
 
@@ -88,6 +93,13 @@ Metrics
 
 Each criticality metric is described textually, accompanied by a formula.
 Furthermore, its properties are described concisely.
+The :doc:`property table </property-table>` compares the properties of all metrics at a glance.
+
+.. toctree::
+  :hidden:
+  :caption: Overview
+
+  /property-table
 
 .. toctree::
   :hidden:
