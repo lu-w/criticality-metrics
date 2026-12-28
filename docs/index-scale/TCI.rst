@@ -4,7 +4,7 @@ Trajectory Criticality Index (TCI)
 Description
 -----------
 
-The \ac{TCI} metric models criticality using an optimization problem [Junietz2018]_.
+The TCI metric models criticality using an optimization problem [Junietz2018]_.
 The task is to find a minimum difficulty value, i.e. how demanding even the easiest option for the vehicle will be under a set of physical and regulatory constraints. 
 For example, if the constraint is to avoid obstacles, then driving straight towards an obstacle and being only a few seconds away requires a large change in steering angle and acceleration to satisfy the constraint of collision avoidance.
 
@@ -13,7 +13,8 @@ Said requirements are based on the necessary longitudinal (:math:`a_x`) and late
 Since both :math:`R_x` and :math:`R_y` are dependent on :math:`a_x` and :math:`a_y`, it suffices to minimize the combined function w.r.t. :math:`a_x` and :math:`a_y`.
 The requirements include concepts such as holding a safe following distance and maximizing distance to obstacles.
 
-Assuming the vehicle behaves according to Kamm's circle, \acs{TCI} for a scene $S$ with an ego vehicle $A_1$ reads as
+Assuming the vehicle behaves according to Kamm's circle, TCI for a scene :math:`S` with an ego vehicle :math:`A_1` reads as
+
 .. math::
 		\mathit{TCI}(A_1,S,t,t_H) = \min_{a_x, a_y} \sum_{\tilde{t}=t}^{t+t_H} w_x R_x(\tilde{t}) + w_y R_y^2(\tilde{t}) + \frac{w_{\mathit{ax}} a_x^2(\tilde{t}) + w_{\mathit{ay}} a_y^2(\tilde{t})}{(\mu_\mathit{max}g)^2}
 
