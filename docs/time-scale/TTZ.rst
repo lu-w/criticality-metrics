@@ -43,7 +43,7 @@ State of the approaching road vehicle, position of pedestrian crossing
 Output scale
 ~~~~~~~~~~~~
 
-:math:`[0,\infty]``, time (s), ratio scale
+:math:`[0,\infty]`, time (s), ratio scale
 
 Reliability
 ~~~~~~~~~~~
