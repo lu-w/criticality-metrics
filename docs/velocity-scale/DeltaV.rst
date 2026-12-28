@@ -1,3 +1,4 @@
+.. title:: Delta-v (Δv)
 
 Delta-v (:math:`\Delta v`)
 ==========================
