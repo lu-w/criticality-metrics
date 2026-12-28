@@ -58,22 +58,22 @@ Output scale
 Reliability
 ~~~~~~~~~~~
 
-Comparable to PET, but additionally dependent on DMM
+No evidence, potentially comparable to PET, but additionally dependent on DMM
 
 Validity
 ~~~~~~~~
 
-Comparable to PET, but additionally dependent on DMM, increased validity for run-time applications; no empirical analysis available
+No evidence, potentially comparable to PET, but additionally dependent on DMM, increased validity for run-time applications
 
 Sensitivity
 ~~~~~~~~~~~
 
-Comparable to PET, but additionally dependent on DMM
+No evidence, potentially comparable to PET, but additionally dependent on DMM
 
 Specificity
 ~~~~~~~~~~~
 
-Comparable to PET, but specificity decreases with increasing distance to intersection
+No evidence, potentially comparable to PET, but specificity decreases with increasing distance to intersection
 
 Prediction model
 ~~~~~~~~~~~~~~~~

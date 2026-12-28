@@ -4,7 +4,8 @@ Time To Brake (TTB)
 Description
 -----------
 
-Please refer to the :doc:`TTM<TTM>`.
+The TTB is the :doc:`TTM<TTM>` for the maneuver 'brake'.
+For the maneuver model, refer to the original sources [Mages2009]_ [Tamke2011]_.
 
 Properties
 ----------
@@ -47,7 +48,7 @@ High, under the assumption that collisions can be reliably predicted
 Validity
 ~~~~~~~~
 
-High for two-actor scenes, medium for more actors when TTB is evaluated under a fixed perspective, but can be increased by aggregating over all actors as at least for one of them, the TTB will be valid
+To the best of our knowledge, no validation studies exist [Westhofen2026]_. Potentially high for two-actor scenes, medium for more actors when TTB is evaluated under a fixed perspective, but can be increased by aggregating over all actors as at least for one of them, the TTB will be valid. Braking is a natural emergency reaction of humans; for AVs, maneuvers besides braking should be considered for an increased validity [Adams1994]_ [Westhofen2026]_
 
 Sensitivity
 ~~~~~~~~~~~

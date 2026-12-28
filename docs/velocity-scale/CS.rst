@@ -6,7 +6,7 @@ Description
 
 CS is concerned with solely estimating the severity of a potential collision in a scenario [Bagdadi2013]_.
 It thus presents as a suitable factor that can enhance various collision probability metrics in ensuring a more accurate representation of criticality.
-From the perspective of an actor :math:`A_1` performing a braking maneuver at time :math:`t_\mathit{evasive}`, it is defined as
+From the perspective of an actor :math:`A_1` performing a braking maneuver at time :math:`t_\mathit{evasive}`, it is defined using the :ref:`Time To Accident (TTA)<time-to-accident>` as
 
 .. math::
 		\mathit{CS}(A_1, A_2) = \Delta v(A_1, A_2, t_\mathit{evasive}) - \left( \mathit{TTA}(A_1, A_2) \cdot \|a_{1}(t_\mathit{evasive})\|_2 \cdot \frac{m_2}{m_1 + m_2} \right) .

@@ -76,22 +76,22 @@ Output scale
 Reliability
 ~~~~~~~~~~~
 
-High, but this largely depends on the models used and thus also on available computational power
+No evidence, potentially high, but this largely depends on the models used and thus also on available computational power
 
 Validity
 ~~~~~~~~
 
-High, but this largely depends on the models used and thus also on available computational power; no empirical analysis available
+No evidence, potentially high, but this largely depends on the models used and thus also on available computational power
 
 Sensitivity
 ~~~~~~~~~~~
 
-High, but this largely depends on the models used and thus also on available computational power
+No evidence, potentially high, but this largely depends on the models used and thus also on available computational power
 
 Specificity
 ~~~~~~~~~~~
 
-High, but this largely depends on the models used and thus also on available computational power
+No evidence, potentially high, but this largely depends on the models used and thus also on available computational power
 
 Prediction model
 ~~~~~~~~~~~~~~~~

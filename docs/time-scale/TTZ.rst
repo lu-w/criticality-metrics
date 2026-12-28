@@ -48,22 +48,22 @@ Output scale
 Reliability
 ~~~~~~~~~~~
 
-Low, as changes in criticality are likely not reflected in TTZ, e.g. changes in walking directions of pedestrians
+No evidence, potentially low, as changes in criticality are likely not reflected in TTZ, e.g. changes in walking directions of pedestrians
 
 Validity
 ~~~~~~~~
 
-Low, as only the pedestrian crossing is regarded to be safety-relevant, and impact of other road users is not considered; no empirical analysis available
+No evidence, potentially low, as only the pedestrian crossing is regarded to be safety-relevant, and impact of other road users is not considered
 
 Sensitivity
 ~~~~~~~~~~~
 
-Low, as VRUs can potentially cross in front of a pedestrian crossing, leading to critical scenarios with high TTZ values
+No evidence, potentially low, as VRUs can potentially cross in front of a pedestrian crossing, leading to critical scenarios with high TTZ values
 
 Specificity
 ~~~~~~~~~~~
 
-Low, if no VRU is present and the vehicle is close to the crossing, the scenario is uncritical, but TTZ approaches 0
+No evidence, potentially low: if no VRU is present and the vehicle is close to the crossing, the scenario is uncritical, but TTZ approaches 0
 
 Prediction model
 ~~~~~~~~~~~~~~~~

@@ -5,17 +5,18 @@ Description
 -----------
 
 Jerk is the rate of change in acceleration, and thus quantifies over the abruptness of a maneuver.
-The measure can simply be formulated as
+For the longitudinal direction, the measure can simply be formulated as
 
 .. math::
-		\mathit{LatJ}(A_1,t) = j_{1,\mathit{lat}}(t), \quad \mathit{LongJ}(A_1,t) = j_{1,\mathit{long}}(t).
+		\mathit{LongJ}(A_1,t) = j_{1,\mathit{long}}(t).
 
 One of the main applications of the measure is the assessment of driving states.
 Using the jerk, it possible to discern different classes of driving styles, e.g. comfortable, angry, anxious, and risky modes [Bellem2018]_ [Feng2017]_.
 Ambros et al. derived an indicator using the longitudinal jerk for the safety of a horizontal curve [Ambros2019]_.
 Another important application area are trains and buses, where for standing passengers, the jerk enables an analysis of their reaction capabilities on the maneuver, e.g. during a change of tracks of a train [Powell2015]_.
 
-The usage of LongJ and LatJ varies, e.g. LongJ can be utilized in the design of an ACC [ISO15622]_ function, whereas LatJ is used for functions dealing with steering maneuvers, e.g. an LKAS [ISO11270]_. 
+LongJ can, for example, be utilized in the design of an ACC [ISO15622]_ function.
+For the lateral direction, refer to the :doc:`Lateral Jerk (LatJ)</jerk-scale/LatJ>`. 
 
 Properties
 ----------
@@ -28,7 +29,7 @@ Yes
 Target values
 ~~~~~~~~~~~~~
 
-1.2 g/s (reference driver) [UNECE157]_, 1.44 g/s (AEB) [UNECE157]_, other upper bounds exist [ISO11270]_ [ISO15622]_
+1.2 g/s (reference driver) [UNECE157]_, 1.44 g/s (AEB) [UNECE157]_, other upper bounds exist [ISO15622]_
 
 Subject type
 ~~~~~~~~~~~~
@@ -58,7 +59,7 @@ High, as jerk outcome is often in accordance with a change in criticality [Bagda
 Validity
 ~~~~~~~~
 
-Low for run-time applications, as jerk makes criticality only measurable on reaction, but high for a-posteriori analysis under the assumption of drivers being reacting to critical events [Bagdadi2013]_
+Low for run-time applications, as jerk makes criticality only measurable on reaction, but high for a-posteriori analysis under the assumption of drivers being reacting to critical events [Bagdadi2013]_. A review from 2018 found no validation studies for deceleration-based indicators, which include jerk [Johnsson2018]_. For motorcycle conflicts at an intersection, jerk-based indicators were more consistent with an expert-based severity ranking than the TTC [Tageldin2015]_
 
 Sensitivity
 ~~~~~~~~~~~

@@ -5,14 +5,12 @@ Description
 -----------
 
 The THW metric calculates the time until actor :math:`A_1` reaches the position of a lead vehicle :math:`A_2` [Jansson2005]_ [Junietz2018a]_.
+Intuitively, it is the time that the driver or system of :math:`A_1` has left to react if the lead vehicle were to stop instantaneously.
 
 .. math::
 		\mathit{THW}(A_1,A_2,t) = \min \{ \tilde{t} \ge 0 \,\mid\, p_1(t+\tilde{t}) = p_2(t) \}\,.
 
-Analogously to THW, one can define the Headway (HW) metric [Jansson2005]_ simply as the distance to a lead vehicle, i.e.
-
-.. math::
-	\mathit{HW}(A_1,A_2,t) = d(p_1(t),p_2(t))\,.
+The corresponding distance is given by the :doc:`Headway (HW)</distance-scale/HW>` metric.
 
 
 Properties
@@ -64,7 +62,7 @@ Medium, comparable to HW with additional consideration of velocity
 Validity
 ~~~~~~~~
 
-Medium, comparable to HW with additional consideration of velocity
+Medium, comparable to HW with additional consideration of velocity. The THW is a special case of the PET, where the CA is the current position of the back of the lead vehicle. Under constant velocity, it equals the TTC for a standing lead vehicle and is thus a partial worst-case TTC, with a potentially higher sensitivity [Westhofen2026]_. A further indication of its validity is its use in legislation for imposing fines [Vogel2003]_ [Luettner2025]_.
 
 Sensitivity
 ~~~~~~~~~~~

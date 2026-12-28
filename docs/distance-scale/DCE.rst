@@ -4,7 +4,12 @@ Distance of Closest Encounter (DCE)
 Description
 -----------
 
-Please refer to the :doc:`TTCE</time-scale/TTCE>`.
+The DCE is the minimal distance that two actors :math:`A_1` and :math:`A_2` are predicted to have from time :math:`t` on [Eggert2014]_, i.e.
+
+.. math::
+		\mathit{DCE}(A_1,A_2,t) = \min_{\tilde{t} \ge 0} d(p_1(t+\tilde{t}),p_2(t+\tilde{t}))\,.
+
+The time until this distance is reached is given by the :doc:`Time To Closest Encounter (TTCE)</time-scale/TTCE>`, which also describes how both metrics can be combined.
 
 Properties
 ----------
@@ -42,22 +47,22 @@ Output scale
 Reliability
 ~~~~~~~~~~~
 
-Medium, often, changes in criticality will not be reflected in a change in spatial proximity, e.g. reductions of velocity
+No evidence, potentially medium, as often, changes in criticality will not be reflected in a change in spatial proximity, e.g. reductions of velocity
 
 Validity
 ~~~~~~~~
 
-Medium, as the interpretation of the spatial proximity depends on other factors such as angles, velocities, and relative positioning; no empirical analysis available
+No evidence, potentially medium, as the interpretation of the spatial proximity depends on other factors such as angles, velocities, and relative positioning
 
 Sensitivity
 ~~~~~~~~~~~
 
-High, as many critical scenes exhibit a spatially close encounter
+No evidence, potentially high, as many critical scenes exhibit a spatially close encounter
 
 Specificity
 ~~~~~~~~~~~
 
-Low, as a not all close encounters, specifically in unstructured or urban settings at low velocities, are directly critical
+No evidence, potentially low, as not all close encounters, specifically in unstructured or urban settings at low velocities, are directly critical
 
 Prediction model
 ~~~~~~~~~~~~~~~~

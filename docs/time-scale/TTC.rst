@@ -6,12 +6,12 @@ Description
 
 For two actors :math:`A_1`, :math:`A_2` at time :math:`t`, the TTC metric returns the minimal time until :math:`A_1` and :math:`A_2` collide using an underlying one-track prediction model for both actors, 
 or infinity if the predicted trajectories do not intersect.
-It is defined by
+It is defined [Hayward1972]_ [Tamke2011]_ by
 
 .. math::
 		\mathit{TTC}(A_1,A_2,t)  = \min \; (\{ \tilde{t} \ge 0 \,\mid\,  d(p_1(t+ \tilde{t}), p_2(t+ \tilde{t})) = 0 \} \cup \{ \infty \}).
 
-A variety of the TTC, called Modified-TTC, is extended under the name of CrI, where it is multiplied with a velocity-based severity estimate [Ozbay2008]_.
+A variety of the TTC, called Modified Time To Collision (MTTC), is extended under the name of Crash Index (CrI), where it is multiplied with a velocity-based severity estimate [Ozbay2008]_.
 
 
 For car following scenarios and from the point of view of a distinguished actor, the TTC delivers a quality estimate on the temporal proximity to a collision that is induced by a maneuver of an actors, e.g. by a braking maneuvers of a lead vehicle. 
@@ -19,7 +19,9 @@ Its validity is however greatly reduced for most DMMs within intersection scenar
 Furthermore, the resulting time still needs to be interpreted w.r.t. the abilities and environment of :math:`A_1`, either by using appropriate target values or composed metrics such as TTM. 
 
 
-One possible aggregate of the TTC to the scenario level is the TTA metric which is defined as
+.. _time-to-accident:
+
+One possible aggregate of the TTC to the scenario level is the Time To Accident (TTA) metric which is defined as
  
 .. math::
 	\mathit{TTA}(A_1, A_2) = \mathit{TTC}(A_1, A_2, t_{\mathit{evasive}})
@@ -69,7 +71,10 @@ Highly depending on the reliability of the predicted collision, for most DMMs re
 Validity
 ~~~~~~~~
 
-Medium, depending on the length of time interval with collision prediction in the scenario, as well as the validity of the DMM [StAubin2015]_
+Medium, depending on the length of time interval with collision prediction in the scenario, as well as the validity of the DMM [StAubin2015]_. The more distant the predicted collision, the lower the chance of a valid assessment [Westhofen2026]_. Several validation studies exist [Johnsson2018]_:
+
+- Car following: adequately represents temporal and spatial collision characteristics along highway segments [Ozbay2008]_. On naturalistic driving data [Dingus2006]_, critical scenarios were separated into two severity groups with a precision of only 35.9 % at an optimal target value of 4.5 s [Lu2021]_.
+- Intersections: validity can be reduced, as collisions are less likely to be predicted [Westhofen2022]_. The TTC can still be used for predicting collision frequencies [ElBasyouny2013]_ and agrees with a literature-based safety ranking of intersections with bicycle infrastructure, but only for target values of 3 s and 4 s [Johnsson2021]_. In simulated left-turn scenarios, only 6 out of 18 cases were identified correctly [Wang2014]_. It was not suited to reproduce an expert-based severity ranking of motorcycle conflicts at an intersection [Tageldin2015]_.
 
 Sensitivity
 ~~~~~~~~~~~

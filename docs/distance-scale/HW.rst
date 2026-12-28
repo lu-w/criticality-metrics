@@ -4,7 +4,12 @@ Headway (HW)
 Description
 -----------
 
-Please refer to the :doc:`THW</time-scale/THW>`.
+The HW metric [Jansson2005]_ is simply the distance of an actor :math:`A_1` to a lead vehicle :math:`A_2`, i.e.
+
+.. math::
+		\mathit{HW}(A_1,A_2,t) = d(p_1(t),p_2(t))\,.
+
+It is the distance-based counterpart of the :doc:`THW</time-scale/THW>`.
 
 Properties
 ----------
@@ -47,7 +52,7 @@ Low, as many changes in criticality (e.g. significantly higher speed in a situat
 Validity
 ~~~~~~~~
 
-Medium, a small distance to front does not always imply high criticality, but is also a factor present in many accidents
+Medium, a small distance to front does not always imply high criticality, but is also a factor present in many accidents; reduced compared to THW, as dynamic information is disregarded [Westhofen2026]_
 
 Sensitivity
 ~~~~~~~~~~~

@@ -22,6 +22,8 @@ Note that to determine :math:`d_\mathit{min}^\mathit{lat}` and :math:`d_\mathit{
 
 Note that RSS has been shown to not consider certain edge cases, e.g. during braking maneuvers and on varying road surfaces and slopes, as well as the issue of perception uncertainty [Koopman2019]_.
 
+Intel published an open-source C++ reference implementation of RSS, `ad-rss-lib <https://github.com/intel/ad-rss-lib>`_, which is now abandoned: it was archived in August 2025 and is no longer maintained.
+
 An extension of RSS-DS measures the temporal extent to which the ego was not able to mitigate the dangerous situation [Jesenski2020]_.
 In accident research, a similar concept of classifying situations as safe and unsafe depending on longitudinal stopping distances was introduced as the Stopping Distance Index (SDI) [Oh2006]_.
 In turn, the SDI is partially based on the idea of the Potential Index for Collision with Urgent Deceleration (PICUD) [Uno2002]_, both comparing the stopping distances of the lead and following vehicle under emergency braking.
@@ -67,12 +69,12 @@ Medium, the nominal nature of the metric's scale can lead to fluctuations if veh
 Validity
 ~~~~~~~~
 
-High, depending mainly on the validity of the safe distance definition of the scenario (e.g. highways or unstructured roads) [Chai2019]_
+High, depending mainly on the validity of the safe distance definition of the scenario (e.g. highways or unstructured roads) [Chai2019]_ and on suitable parameter values, while varying road surfaces and slopes are not considered [Koopman2019]_. For car-following [Xu2021]_ and cut-in scenarios [Liu2021]_, RSS with calibrated parameters increased the safety performance of a simulated ACC on critical events, which were identified by other metrics and human annotation. This gives some evidence of validity relative to the employed measurements [Westhofen2026]_
 
 Sensitivity
 ~~~~~~~~~~~
 
-High, due to over-approximation of safe space [Chai2019]_, although reduced for edge cases [Koopman2019]_
+High, due to over-approximation of safe space [Chai2019]_, although reduced for edge cases [Koopman2019]_; formal safety proofs exist for the longitudinal direction [Strauss2023]_
 
 Specificity
 ~~~~~~~~~~~

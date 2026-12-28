@@ -6,10 +6,7 @@ Description
 
 The TTCE is a distance-dependent risk indicator, which generalizes the concept of the TTC to the non-collision case [Eggert2014]_.
 At time :math:`t`, the TTCE measures the time :math:`\tilde{t}>0` for which the distance to other actors in a scenario becomes minimal.
-The corresponding minimal distance is called the DCE. The formulae are
-
-.. math::
-		\mathit{DCE}(A_1,A_2,t) = \min_{\tilde{t} \ge 0} d(p_1(t+\tilde{t}),p_2(t+\tilde{t}))\,,
+The corresponding minimal distance is given by the :doc:`Distance of Closest Encounter (DCE)</distance-scale/DCE>`. The formula is
 
 .. math::
 		\mathit{TTCE}(A_1,A_2,t)  = \text{arg}\,\text{min}_{\tilde{t} \ge 0} d(p_1(t+\tilde{t}),p_2(t+\tilde{t}))\,.
@@ -53,22 +50,22 @@ Output scale
 Reliability
 ~~~~~~~~~~~
 
-Higher than TTC as the DMM is not constraint to a predict a collision
+No evidence, potentially higher than TTC, as the DMM is not constraint to a predict a collision
 
 Validity
 ~~~~~~~~
 
-Low, as the closest encounter is not necessarily a critical event, increased when used with a DCE threshold to delineate critical from non-critical encounters
+No evidence, potentially low, as the closest encounter is not necessarily a critical event, increased when used with a DCE threshold to delineate critical from non-critical encounters
 
 Sensitivity
 ~~~~~~~~~~~
 
-High, as many critical scenes exhibit temporal proximity to a close encounter
+No evidence, potentially high, as many critical scenes exhibit temporal proximity to a close encounter
 
 Specificity
 ~~~~~~~~~~~
 
-Low, as a closest encounter is not always a critical event
+No evidence, potentially low, as a closest encounter is not always a critical event
 
 Prediction model
 ~~~~~~~~~~~~~~~~

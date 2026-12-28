@@ -27,6 +27,8 @@ Joksch [Joksch1993]_ presents a model connecting :math:`\Delta v` to the probabi
 
 This connection provides an easily interpretable measure.
 
+For an application at run-time, the velocity after the collision has to be predicted; in the simplest case, it is assumed to be zero [Westhofen2026]_.
+
 Properties
 ----------
 
@@ -69,7 +71,7 @@ High reliability for collisions, greatly reduced for near-miss scenarios
 Validity
 ~~~~~~~~
 
-High, if used to estimate injury severity of a collision [Gabauer2006]_; very low if used for non-collision scenarios
+High, if used to estimate injury severity of a collision [Gabauer2006]_; very low if used for non-collision scenarios. The model of Joksch was found to be surprisingly valid for two-vehicle collisions, given its simple computation [Shelby2011]_ [Westhofen2026]_
 
 Sensitivity
 ~~~~~~~~~~~

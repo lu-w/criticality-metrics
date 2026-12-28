@@ -14,6 +14,7 @@ Therefore,
 The TTM can be extended to scenarios by aggregating over time and actors. For analytic purposes, an extension of the output scale to negative values is possible. 
 
 Various special cases of the TTM metric have been considered [Tamke2011]_ [Wagner2018]_ [Junietz2018a]_, including Time To Brake (TTB) [Mages2009]_ (i.e., m = 'brake'), Time To Steer (TTS) [Hillenbrand2006]_ (i.e. m = 'steer'), and Time To Kickdown (TTK) [Hillenbrand2006]_ (i.e. m = 'kickdown').
+For the underlying maneuver models, refer to these original sources.
 
 Properties
 ----------
@@ -51,22 +52,22 @@ Output scale
 Reliability
 ~~~~~~~~~~~
 
-High, under the assumption that collisions can be reliably predicted
+No evidence, potentially high, under the assumption that collisions can be reliably predicted
 
 Validity
 ~~~~~~~~
 
-High, but depends on validity of the threat mitigation maneuver as well as the collision prediction of the DMM
+No evidence, potentially high, but depends on validity of the threat mitigation maneuver as well as the collision prediction of the DMM
 
 Sensitivity
 ~~~~~~~~~~~
 
-High, but depends on feasibility of the threat mitigation maneuver; if :math:`m` is not feasible in actually critical scenarios, sensitivity is reduced
+No evidence, potentially high, but depends on feasibility of the threat mitigation maneuver; if :math:`m` is not feasible in actually critical scenarios, sensitivity is reduced
 
 Specificity
 ~~~~~~~~~~~
 
-High, but depends on maneuver :math:`m`: if for a scene with :math:`\mathit{TTM} \leq 0` feasible threat mitigation maneuvers :math:`\neq m` exist, specificity is reduced
+No evidence, potentially high, but depends on maneuver :math:`m`: if for a scene with :math:`\mathit{TTM} \leq 0` feasible threat mitigation maneuvers :math:`\neq m` exist, specificity is reduced
 
 Prediction model
 ~~~~~~~~~~~~~~~~

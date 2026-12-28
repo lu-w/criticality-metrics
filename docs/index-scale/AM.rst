@@ -58,7 +58,7 @@ Low, as a change in accident outcome can be related to only minor changes in cri
 Validity
 ~~~~~~~~
 
-Medium, due to maximal specificity but low sensitivity
+No evidence, potentially medium, due to maximal specificity but low sensitivity
 
 Sensitivity
 ~~~~~~~~~~~

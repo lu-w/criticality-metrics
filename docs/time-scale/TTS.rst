@@ -4,7 +4,8 @@ Time To Steer (TTS)
 Description
 -----------
 
-Please refer to the :doc:`TTM<TTM>`.
+The TTS is the :doc:`TTM<TTM>` for the maneuver 'steer'.
+For the maneuver model, refer to the original sources [Hillenbrand2006]_ [Tamke2011]_.
 
 Properties
 ----------

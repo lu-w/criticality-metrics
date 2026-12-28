@@ -58,22 +58,22 @@ Output scale
 Reliability
 ~~~~~~~~~~~
 
-Depends on reliability of TTZ, but with the advantage of being robust against 'jumps' in TTZ due to integration over time
+No evidence, potentially comparable to TTZ, but with the advantage of being robust against 'jumps' in TTZ due to integration over time
 
 Validity
 ~~~~~~~~
 
-High if all assumptions hold, due to consideration of severity and probability, but dependent on validity of TTZ and :math:`s_\mathit{imp}`; no empirical analysis available
+No evidence, potentially high if all assumptions hold, due to consideration of severity and probability, but dependent on validity of TTZ and :math:`s_\mathit{imp}`
 
 Sensitivity
 ~~~~~~~~~~~
 
-High, as constant velocity model can be considered an adverse estimation of future development at pedestrian crossings
+No evidence, potentially high, as constant velocity model can be considered an adverse estimation of future development at pedestrian crossings
 
 Specificity
 ~~~~~~~~~~~
 
-Medium, as prediction model does not consider reactive behavior of participants on each other
+No evidence, potentially medium, as prediction model does not consider reactive behavior of participants on each other
 
 Prediction model
 ~~~~~~~~~~~~~~~~

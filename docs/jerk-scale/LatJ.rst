@@ -4,7 +4,13 @@ Lateral Jerk (LatJ)
 Description
 -----------
 
-Please refer to the :doc:`longitudinal jerk</jerk-scale/LongJ>`.
+LatJ is the lateral component of the jerk, i.e. the rate of change in lateral acceleration:
+
+.. math::
+		\mathit{LatJ}(A_1,t) = j_{1,\mathit{lat}}(t).
+
+It is used for functions dealing with steering maneuvers, e.g. an LKAS [ISO11270]_.
+For a general description of the jerk and its applications, refer to the :doc:`Longitudinal Jerk (LongJ)</jerk-scale/LongJ>`.
 
 Properties
 ----------
@@ -17,7 +23,7 @@ Yes
 Target values
 ~~~~~~~~~~~~~
 
-0.1 g/s (curve safety) [Ambros2019]_, 0.5 g/s [UNECE79]_, other upper bounds exist [ISO11270]_ [ISO22179]_
+0.1 g/s (curve safety) [Ambros2019]_, 0.5 g/s [UNECE79]_, 5 m/s³ as moving average over 0.5 s (LKAS) [ISO11270]_, other upper bounds exist [ISO22179]_
 
 Subject type
 ~~~~~~~~~~~~
@@ -47,7 +53,7 @@ High, as jerk outcome is often in accordance with a change in criticality [Bagda
 Validity
 ~~~~~~~~
 
-Low for run-time applications, as jerk makes criticality only measurable on reaction, but high for a-posteriori analysis under the assumption of drivers being reacting to critical events [Bagdadi2013]_
+Low for run-time applications, as jerk makes criticality only measurable on reaction, but high for a-posteriori analysis under the assumption of drivers being reacting to critical events [Bagdadi2013]_; for validation studies on jerk, see :doc:`LongJ</jerk-scale/LongJ>`
 
 Sensitivity
 ~~~~~~~~~~~

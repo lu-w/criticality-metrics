@@ -10,6 +10,7 @@ The TTR metric [Hillenbrand2006]_ [Tamke2011]_ approximates the latest time unti
 		\mathit{TTR}(A_1,A_2,t) = \max_{m \in M} \mathit{TTM}(A_1,A_2,t,m)\,.
 
 For example, as a set of maneuvers, one might select :math:`M = \{`'brake', 'steer', 'kickdown':math:`\}`.
+For the maneuver models, refer to the original sources [Hillenbrand2006]_ [Tamke2011]_.
 
 Properties
 ----------
@@ -52,7 +53,7 @@ High, under the assumption that collisions can be reliably predicted
 Validity
 ~~~~~~~~
 
-High, claimed to be 'an adequate metric to assess the criticality [...] since it directly relates to the driver’s possible actions' [Hillenbrand2006]_, but also dependent on maneuvers and collision prediction
+Potentially high, claimed to be 'an adequate metric to assess the criticality [...] since it directly relates to the driver’s possible actions' [Hillenbrand2006]_, but also dependent on maneuvers and collision prediction. The original work examined example scenarios as initial evidence; no assessment on diverse data is known [Westhofen2026]_
 
 Sensitivity
 ~~~~~~~~~~~

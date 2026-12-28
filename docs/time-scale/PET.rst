@@ -15,7 +15,7 @@ Note that the PET is undefined for scenarios where the above assumption does not
 This can happen if both actors have entered CA before any of them was able to leave it.
 Moreover, depending on the definition of CA, a PET of 0 might not indicate an accident [Laureshyn2010]_.
 
-Allen et al. also introduce two semi-predictive versions of the PET, called GT and IAPE, which inherit the properties of PET and are not considered any further here [Allen1978]_.
+Allen et al. also introduce two semi-predictive versions of the PET, called Gap Time (GT) and Initially Attempted Post Encroachment Time (IAPE), which inherit the properties of PET and are not considered any further here [Allen1978]_.
 Both metrics, GT and IAPE, measure :math:`t_{\text{exit}}(A_1,\mathit{CA})` and predict :math:`t_{\text{entry}}(A_2,\mathit{CA})` at different points in time using a constant velocity model.
 Therefore, they can be seen as an evaluation of the PrET at a specific time point.
 
@@ -30,7 +30,7 @@ No
 Target values
 ~~~~~~~~~~~~~
 
-<1 s [Varhelyi1998]_, 1.5 s [Peesapati2018]_ (threshold for critical), >2 s [Varhelyi1998]_ (normal interaction), multiple intersections, vehicle classes, and thresholds have been studied [Paul2020]_
+<1 s [Varhelyi1998]_, 1.5 s [Peesapati2018]_ (threshold for critical), >2 s [Varhelyi1998]_ (normal interaction), 1 s [Paul2020]_ (threshold for critical, unsignalized intersections on four-lane intercity highways)
 
 Subject type
 ~~~~~~~~~~~~
@@ -60,7 +60,11 @@ Can be reduced if reactive behavior leads to :math:`t_\mathit{exit}(A_1, \mathit
 Validity
 ~~~~~~~~
 
-According to Allen, 'conceptually sound descriptor', correlation with collision history was highest, but non-significant [Allen1978]_, possibly reduced if actor bypasses CA for collision avoidance (e.g. emergency braking before reaching CA)
+According to Allen, 'conceptually sound descriptor', correlation with collision history was highest, but non-significant [Allen1978]_, possibly reduced if actor bypasses CA for collision avoidance (e.g. emergency braking before reaching CA). Several validation studies exist [Johnsson2018]_, with mixed results:
+
+- For opposing left turns at 18 signalized intersections, PET occurrences correlate with the number of collisions only at target values below 1.5 s [Peesapati2013]_.
+- For pedestrians and left-turning vehicles at eight intersections, no correlation with the estimated number of accidents was found [Lord1996]_.
+- For intersections with bicycle infrastructure, the PET did not agree with a literature-based safety ranking at any target value [Johnsson2021]_.
 
 Sensitivity
 ~~~~~~~~~~~

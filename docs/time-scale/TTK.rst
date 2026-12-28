@@ -4,7 +4,8 @@ Time To Kickdown (TTK)
 Description
 -----------
 
-Please refer to the :doc:`TTM<TTM>`.
+The TTK is the :doc:`TTM<TTM>` for the maneuver 'kickdown'.
+For the maneuver model, refer to the original sources [Hillenbrand2006]_ [Tamke2011]_.
 
 Properties
 ----------
@@ -42,22 +43,22 @@ Output scale
 Reliability
 ~~~~~~~~~~~
 
-High, under the assumption that collisions can be reliably predicted
+No evidence, potentially high, under the assumption that collisions can be reliably predicted
 
 Validity
 ~~~~~~~~
 
-High if used in combination with other criticality metrics, unclear if used exclusively; no sources were found on the validity of examining kickdown maneuvers for threat mitigation
+No evidence, potentially high if used in combination with other criticality metrics, unclear if used exclusively
 
 Sensitivity
 ~~~~~~~~~~~
 
-Medium, due to kickdown not always being an actually realizable maneuver, thus high TTK values can be measured in effectively critical scenarios
+No evidence, potentially medium, due to kickdown not always being an actually realizable maneuver, thus high TTK values can be measured in effectively critical scenarios
 
 Specificity
 ~~~~~~~~~~~
 
-Medium, as potentially other feasible threat mitigation maneuvers exist (e.g. braking) even for scenes where TTK :math:`\leq 0`
+No evidence, potentially medium, as potentially other feasible threat mitigation maneuvers exist (e.g. braking) even for scenes where TTK :math:`\leq 0`
 
 Prediction model
 ~~~~~~~~~~~~~~~~

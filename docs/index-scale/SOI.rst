@@ -51,22 +51,22 @@ Output scale
 Reliability
 ~~~~~~~~~~~
 
-Medium, due to the nominal nature of the conflict definition, which leads to fluctuations if vehicles exist close the boundaries of personal space
+No evidence, potentially medium, due to the nominal nature of the conflict definition, which leads to fluctuations if vehicles exist close the boundaries of personal space
 
 Validity
 ~~~~~~~~
 
-Medium, since temporal and dynamical aspects are ignored due to binary evaluation; no empirical analysis available
+No evidence, potentially medium, since temporal and dynamical aspects are ignored due to binary evaluation
 
 Sensitivity
 ~~~~~~~~~~~
 
-Medium, as already a single safe space violation can lead to an accident
+No evidence, potentially medium, as already a single safe space violation can lead to an accident
 
 Specificity
 ~~~~~~~~~~~
 
-Medium, as multiple safe space violations are associated but with but not necessarily causative for accidents
+No evidence, potentially medium, as multiple safe space violations are associated but with but not necessarily causative for accidents
 
 Prediction model
 ~~~~~~~~~~~~~~~~

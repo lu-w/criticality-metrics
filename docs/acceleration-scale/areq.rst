@@ -12,7 +12,7 @@ Based on :math:`{a}_{\mathit{long,req}}` and :math:`{a}_{\mathit{lat,req}}`, the
 		{a}_{\mathit{req}}(A_1, A_2, t) = \sqrt{{a}_{\mathit{long,req}}(A_1, A_2, t)^2 + {a}_{\mathit{lat,req}}(A_1, A_2, t)^2}\,.
 
 More complex aggregates might also take into account the maximally available acceleration in each direction by incorporating the coefficient of friction :math:`\mu`.
-Also, let us mention the :math:`{a}_{\mathit{req,cond}}` [Neurohr2021]_ which combines :math:`{a}_{\mathit{req}}` and SPrET for the analysis of urban intersection scenarios:
+Also, let us mention the Conditional Required Acceleration (:math:`{a}_{\mathit{req,cond}}`) [Neurohr2021]_ which combines :math:`{a}_{\mathit{req}}` and SPrET for the analysis of urban intersection scenarios:
 
 .. math::
 	{a}_{\mathit{req,cond}}(A_1,A_2,t)  =  \begin{cases}
@@ -36,7 +36,7 @@ Yes
 Target values
 ~~~~~~~~~~~~~
 
--3.4 m/s² (scenario classification) [Huber2020]_, other values for lateral and longitudinal required acceleration may apply
+-3.4 m/s² (scenario classification) [Huber2020]_, for separate values per direction, see the target values of the :doc:`longitudinal</acceleration-scale/alongreq>` and :doc:`lateral required acceleration</acceleration-scale/alatreq>`
 
 Subject type
 ~~~~~~~~~~~~

@@ -71,22 +71,22 @@ Output scale
 Reliability
 ~~~~~~~~~~~
 
-High, but additionally depends on the reliability of the safety potentials
+No evidence, potentially high, but additionally depends on the reliability of the safety potentials
 
 Validity
 ~~~~~~~~
 
-High inside time window, but greatly dependent on validity of potential definition; no empirical analysis available
+No evidence, potentially high inside time window, but greatly dependent on validity of potential definition
 
 Sensitivity
 ~~~~~~~~~~~
 
-Potentially high, but depends on safety procedures and potential definition
+No evidence, potentially high, but depends on safety procedures and potential definition
 
 Specificity
 ~~~~~~~~~~~
 
-Potentially high, but depends on safety procedures and potential definition
+No evidence, potentially high, but depends on safety procedures and potential definition
 
 Prediction model
 ~~~~~~~~~~~~~~~~
