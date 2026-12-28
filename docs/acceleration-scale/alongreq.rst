@@ -1,3 +1,5 @@
+.. title:: Required Longitudinal Acceleration (a_long,req)
+
 Required Longitudinal Acceleration (:math:`{a}_{\mathit{long,req}}`)
 ====================================================================
 
