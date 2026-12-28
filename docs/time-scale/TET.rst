@@ -31,17 +31,17 @@ None found
 Subject type
 ~~~~~~~~~~~~
 
-Depends on the underlying metric, e.g.\ TTC
+Depends on the underlying metric, e.g. TTC
 
 Scenario type
 ~~~~~~~~~~~~~
 
-Depends on the underlying metric, e.g.\ TTC
+Depends on the underlying metric, e.g. TTC
 
 Inputs
 ~~~~~~
 
-Inputs of the underlying metric, e.g.\ TTC, together with a target value :math:`\tau`
+Inputs of the underlying metric, e.g. TTC, together with a target value :math:`\tau`
 
 Output scale
 ~~~~~~~~~~~~
