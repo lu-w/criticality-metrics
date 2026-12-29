@@ -13,7 +13,7 @@ Therefore,
 
 The TTM can be extended to scenarios by aggregating over time and actors. For analytic purposes, an extension of the output scale to negative values is possible. 
 
-Various special cases of the TTM metric have been considered [Tamke2011]_ [Wagner2018]_ [Junietz2018a]_, including :doc:`Time To Brake (TTB)<TTB>` [Mages2009]_ (i.e., m = 'brake'), :doc:`Time To Steer (TTS)<TTS>` [Hillenbrand2006]_ (i.e. m = 'steer'), and :doc:`Time To Kickdown (TTK)<TTK>` [Hillenbrand2006]_ (i.e. m = 'kickdown').
+Various special cases of the TTM metric have been considered [Tamke2011]_ [Wagner2018]_ [Junietz2018a]_, including :doc:`Time To Brake (TTB)<TTB>` [Hillenbrand2006]_ [Mages2009]_ (i.e., m = 'brake'), :doc:`Time To Steer (TTS)<TTS>` [Hillenbrand2006]_ (i.e. m = 'steer'), and :doc:`Time To Kickdown (TTK)<TTK>` [Hillenbrand2006]_ (i.e. m = 'kickdown').
 For the underlying maneuver models, refer to these original sources.
 
 Properties
