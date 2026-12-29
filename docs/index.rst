@@ -39,8 +39,6 @@ LKAS          Lane Keeping Assistance System
 DMM           Dynamic Motion Model
 MM            Maneuver Model
 CA            Conflict Area
-TT            Two Track
-OT            One Track
 ============  ==============================
 
 Details on the prediction models, including DMMs and one and two track models, are given in Section 5.1 of [Westhofen2022]_.
