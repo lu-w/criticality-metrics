@@ -1,0 +1,5 @@
+# Maps the names in the commits to the names shown in the author list on the start page.
+# Git and GitHub format: Proper Name <email address used in the commits>
+Christian Neurohr <christian.neurohr@offis.de>
+Tjark Koopmann <tjark.koopmann@offis.de>
+Tjark Koopmann <tjark.koopmann@dlr.de>
