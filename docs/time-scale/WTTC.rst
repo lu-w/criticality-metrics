@@ -24,7 +24,7 @@ Yes
 Target values
 ~~~~~~~~~~~~~
 
-1 s (scenario classification) [Huber2020]_, for comparison: 0.93 s and 1.41 s when following with an ACC gap time :math:`\tau` of 1 s and 2 s, respectively (50 km/h, lead vehicle at 30 km/h) [Wachenfeld2016]_
+1 s (scenario classification) [Huber2020]_. For comparison: if a vehicle with Adaptive Cruise Control (ACC) drives at 50 km/h behind a lead vehicle at 30 km/h, the WTTC is 0.93 s for a time gap of 1 s and 1.41 s for a time gap of 2 s [Wachenfeld2016]_.
 
 Subject type
 ~~~~~~~~~~~~
