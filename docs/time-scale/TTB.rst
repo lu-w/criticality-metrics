@@ -5,7 +5,7 @@ Description
 -----------
 
 The TTB is the :doc:`TTM<TTM>` for the maneuver 'brake'.
-For the maneuver model, refer to the original sources [Mages2009]_ [Tamke2011]_.
+For the maneuver model, refer to the original sources [Hillenbrand2006]_ [Mages2009]_ [Tamke2011]_.
 
 Properties
 ----------
@@ -18,7 +18,7 @@ Yes
 Target values
 ~~~~~~~~~~~~~
 
-0.4 s [Tamke2011]_ (selection of a minimal risk maneuver), 0.6 s [Junietz2018a]_ (observed as critical by human subjects), 1 s [Junietz2018a]_ [Huber2020]_ (threshold for critical)
+0.4 s [Tamke2011]_ (selection of a minimal risk maneuver in an exemplary situation), 0.6 s [Junietz2018a]_ (observed as critical by human subjects), 1 s [Junietz2018a]_ [Huber2020]_ (threshold for critical)
 
 Subject type
 ~~~~~~~~~~~~
