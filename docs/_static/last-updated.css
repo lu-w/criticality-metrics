@@ -1,0 +1,10 @@
+/* A small, muted line that belongs to the page title above it. */
+h1:has(+ .page-last-updated) {
+  margin-bottom: 0.25rem;
+}
+
+.page-last-updated {
+  margin: 0 0 1.25rem;
+  font-size: 0.8rem;
+  color: var(--color-foreground-muted);
+}

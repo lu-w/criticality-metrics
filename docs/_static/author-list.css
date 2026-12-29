@@ -1,0 +1,8 @@
+/* The authors, directly below the title of the start page. */
+h1:has(+ .page-authors) {
+  margin-bottom: 0.5rem;
+}
+
+.page-authors {
+  margin: 0 0 0.25rem;
+}
