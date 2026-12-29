@@ -5,10 +5,11 @@ Description
 -----------
 
 The THW metric calculates the time until actor :math:`A_1` reaches the position of a lead vehicle :math:`A_2` [Jansson2005]_ [Junietz2018a]_.
-Intuitively, it is the time that the driver or system of :math:`A_1` has left to react if the lead vehicle were to stop instantaneously.
 
 .. math::
 		\mathit{THW}(A_1,A_2,t) = \min \{ \tilde{t} \ge 0 \,\mid\, p_1(t+\tilde{t}) = p_2(t) \}\,.
+
+Intuitively, it is the time that actor :math:`A_1` has left to react if the lead vehicle :math:`A_2` came to an immediate standstill at its current position, i.e., without braking and without covering any further distance.
 
 The corresponding distance is given by the :doc:`Headway (HW)</distance-scale/HW>` metric.
 
