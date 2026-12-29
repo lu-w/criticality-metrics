@@ -71,7 +71,7 @@ High reliability for collisions, greatly reduced for near-miss scenarios
 Validity
 ~~~~~~~~
 
-High, if used to estimate injury severity of a collision [Gabauer2006]_; very low if used for non-collision scenarios. The model of Joksch was found to be quite valid for two-vehicle collisions, given its simple computation [Shelby2011]_ [Westhofen2026]_
+High, if used to estimate injury severity of a collision [Gabauer2006]_; very low if used for non-collision scenarios. The model of Joksch was found to be notably valid for two-vehicle collisions, given its simple computation [Shelby2011]_ [Westhofen2026]_
 
 Sensitivity
 ~~~~~~~~~~~
