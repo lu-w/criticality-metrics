@@ -43,7 +43,7 @@ Target values
 
 1 s [Hayward1972]_ [Huber2020]_, 1.5 s, [Sacchi2016]_, [ElBasyouny2013]_, 3 s [Autey2012]_ (all data separation), 1.22 s [Junietz2018a]_ (threshold for critical), 2 s [UNECE157]_ (upper limit for danger in the driver model for Automated Lane Keeping Systems (ALKS), cut-in scenario), 3 to 4 s [Johnsson2021b]_ (bicyclists and turning motor vehicles at signalized intersections), 4.5 s [Lu2021]_ (separation of two severity groups, low precision)
 
-The values of 3 to 4 s are considerably higher than the common values of 0.5 to 1.5 s, as they serve a different purpose. They were used to count interactions and compare the risk between intersections in three countries, not to identify a single critical situation. In this study, lower target values selected only few events, e.g. at most 12 per day and intersection for a TTC below 2 s, and correlated less with the expected number of crashes [Johnsson2021b]_.
+The values of 3 to 4 s are higher because they were used to compare the risk between intersections, not to identify a single critical situation [Johnsson2021b]_.
 
 Subject type
 ~~~~~~~~~~~~
