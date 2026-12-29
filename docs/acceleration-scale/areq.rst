@@ -36,7 +36,7 @@ Yes
 Target values
 ~~~~~~~~~~~~~
 
--3.4 m/s² (scenario classification) [Huber2020]_, for separate values per direction, see the target values of the :doc:`longitudinal</acceleration-scale/alongreq>` and :doc:`lateral required acceleration</acceleration-scale/alatreq>`
+-3.4 m/s² (scenario classification) [Huber2020]_. The :doc:`longitudinal</acceleration-scale/alongreq>` and the :doc:`lateral required acceleration</acceleration-scale/alatreq>` have their own target values.
 
 Subject type
 ~~~~~~~~~~~~
