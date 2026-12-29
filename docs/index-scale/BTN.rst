@@ -55,7 +55,7 @@ Comparable to :math:`a_{\mathit{long,req}}`
 Validity
 ~~~~~~~~
 
-Better than :math:`a_{\mathit{long,req}}` [Zheng2019]_, depends on :math:`a_{\mathit{long,req}}` and :math:`a_{\mathit{long,min}}` estimate; suited for inter-vehicle comparisons; no empirical analysis available
+No evidence, potentially better than :math:`a_{\mathit{long,req}}` if the available braking capability is known accurately [Zheng2019]_; depends on :math:`a_{\mathit{long,req}}` and :math:`a_{\mathit{long,min}}` estimate; suited for inter-vehicle comparisons
 
 Sensitivity
 ~~~~~~~~~~~
