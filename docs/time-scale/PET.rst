@@ -30,7 +30,7 @@ No
 Target values
 ~~~~~~~~~~~~~
 
-<1 s [Varhelyi1998]_, 1.5 s [Peesapati2018]_ (threshold for critical), >2 s [Varhelyi1998]_ (normal interaction), 1 s [Paul2020]_ (threshold for critical, unsignalized intersections on four-lane intercity highways)
+<1 s [Varhelyi1998]_, 1.5 s [Peesapati2018]_ (threshold for critical), >2 s [Varhelyi1998]_ (normal interaction), 1 s [Paul2020]_ (threshold for critical, unsignalized intersections on four-lane intercity highways), 1 s [Peesapati2013]_ (best correlation with crash history, opposing left turns at signalized intersections)
 
 Subject type
 ~~~~~~~~~~~~
@@ -62,9 +62,10 @@ Validity
 
 According to Allen, 'conceptually sound descriptor', correlation with collision history was highest, but non-significant [Allen1978]_, possibly reduced if actor bypasses CA for collision avoidance (e.g. emergency braking before reaching CA). Several validation studies exist [Johnsson2018]_, with mixed results:
 
-- For opposing left turns at 18 signalized intersections, PET occurrences correlate with the number of collisions only at target values below 1.5 s [Peesapati2013]_.
+- For opposing left turns at 18 signalized intersections in the United States, the number of PET occurrences correlates well with the actual number of collisions only at low target values [Peesapati2013]_. The rank correlation coefficient is 0.81 for a target value of 1 s and 0.62 for 1.5 s. For target values of 2 s and above, it is weaker, with 0.50 for 2 s, 0.45 for 2.5 s, and 0.44 for 3 s [Peesapati2014]_.
 - For pedestrians and left-turning vehicles at eight intersections, no correlation with the estimated number of accidents was found [Lord1996]_.
 - For intersections with bicycle infrastructure, the PET did not agree with a literature-based safety ranking at any target value [Johnsson2021]_.
+- For bicyclists and turning motor vehicles at nine signalized intersections in Scandinavia, the number of PET occurrences below 3 to 5 s correlates with the expected number of crashes (:math:`R^2` of 0.73 to 0.76), but almost perfectly with the mere number of interactions (:math:`R^2` of 0.98 to 0.99). For a target value of 1 s, there is no correlation with crashes. Relative to the number of interactions, the PET disagreed with a crash model at any target value, and the authors consider it unsuitable under the tested conditions [Johnsson2021b]_.
 
 Sensitivity
 ~~~~~~~~~~~

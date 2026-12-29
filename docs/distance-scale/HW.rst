@@ -22,7 +22,7 @@ Yes
 Target values
 ~~~~~~~~~~~~~
 
-50 m [Junietz2018a]_ (threshold for fines)
+50 m [Junietz2018a]_ (threshold for fines; minimum distance for trucks above 3.5 t and buses driving faster than 50 km/h on German motorways [StVO]_)
 
 Subject type
 ~~~~~~~~~~~~
