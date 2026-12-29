@@ -59,7 +59,7 @@ Largely depends on the used potential functions
 Validity
 ~~~~~~~~
 
-No evidence for the general concept, largely depends on the used potential functions; a related approach, the Probabilistic Driving Risk Field, has been evaluated on naturalistic driving data [Lu2021]_
+No evidence for the general concept, largely depends on the used potential functions; a related approach, the Probabilistic Driving Risk Field, detected all 28 high-risk events in naturalistic car following data, but also classified 50 of the 57 low-risk events as high-risk [Lu2021]_
 
 Sensitivity
 ~~~~~~~~~~~
