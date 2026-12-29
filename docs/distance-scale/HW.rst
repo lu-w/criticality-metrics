@@ -52,7 +52,7 @@ Low, as many changes in criticality (e.g. significantly higher speed in a situat
 Validity
 ~~~~~~~~
 
-Medium, a small distance to front does not always imply high criticality, but is also a factor present in many accidents; reduced compared to THW, as dynamic information is disregarded [Westhofen2026]_
+Medium, a small distance to front does not always imply high criticality, but is also a factor present in many accidents; reduced compared to THW, as dynamic information is disregarded [Westhofen2026]_. In particular, velocity is a factor for the perceived criticality when following a vehicle [Tscharn2018]_, but is not considered by the HW.
 
 Sensitivity
 ~~~~~~~~~~~
