@@ -65,12 +65,12 @@ Medium, comparable to HW with additional consideration of velocity
 Validity
 ~~~~~~~~
 
-Medium, comparable to HW with additional consideration of velocity. The THW is a special case of the PET, where the CA is the current position of the back of the lead vehicle. Under constant velocity, it equals the TTC for a standing lead vehicle and is thus a partial worst-case TTC, with a potentially higher sensitivity [Westhofen2026]_. A further indication of its validity is its use in legislation for imposing fines [Vogel2003]_ [Luettner2025]_.
+Medium, comparable to HW with additional consideration of velocity. The THW is a special case of the PET, where the CA is the current position of the back of the lead vehicle. Under constant velocity, it equals the TTC for a standing lead vehicle and is thus a partial worst-case TTC [Westhofen2026]_. A further indication of its validity is its use in legislation for imposing fines [Vogel2003]_ [Luettner2025]_.
 
 Sensitivity
 ~~~~~~~~~~~
 
-High, indicated by its use in legislation [Junietz2018a]_, also considers velocity compared to HW
+High, indicated by its use in legislation [Junietz2018a]_, also considers velocity compared to HW; potentially higher than TTC, as it is a partial worst-case TTC [Westhofen2026]_
 
 Specificity
 ~~~~~~~~~~~
