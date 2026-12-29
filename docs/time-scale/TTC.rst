@@ -51,7 +51,7 @@ Optimal for road vehicles (automated and human), sub-optimal for VRUs
 Scenario type
 ~~~~~~~~~~~~~
 
-Overlapping predicted trajectories for a significant time span in the scenario
+Overlapping predicted trajectories for a significant time span in the scenario, best suited for car following, possibly reduced validity at intersections
 
 Inputs
 ~~~~~~
