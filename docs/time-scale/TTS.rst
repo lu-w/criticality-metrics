@@ -18,7 +18,7 @@ Yes
 Target values
 ~~~~~~~~~~~~~
 
-0.47 s [Junietz2018a]_ (threshold for critical), 1 s [Huber2020]_ (ADF testing)
+0.47 s [Junietz2018a]_ (threshold for critical), 1 s [Huber2020]_ (testing of Automated Driving Systems (ADS))
 
 Subject type
 ~~~~~~~~~~~~

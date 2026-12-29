@@ -7,7 +7,7 @@ Description
 P-MC produces a collision probability estimation based on future evolutions from a Monte Carlo path planning prediction [Broadhurst2005]_.
 At first, a binary representation of the road geometry with the distinction of drivable and non-drivable is generated.
 If the ego enters a non-drivable region, a collision is detected. Every object in the scene has a state, denoted by :math:`s_i(t) = (p_i(t), v_i(t))`, and control inputs :math:`u_i(t)`.
-The motion of each object is then described by an ODE of the form :math:`\dot s_i(t) = f(s_i(t), u_i(t))`.
+The motion of each object is then described by an ordinary differential equation of the form :math:`\dot s_i(t) = f(s_i(t), u_i(t))`.
 For example stationary obstacles are modeled by :math:`f \equiv 0` and vehicles are modeled by the simple car state update equation
 
 .. math::

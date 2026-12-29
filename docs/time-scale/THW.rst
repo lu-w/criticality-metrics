@@ -25,7 +25,7 @@ Yes
 Target values
 ~~~~~~~~~~~~~
 
-2 s [UNECE157]_ (upper limit for danger in the driver model for ALKS, cut-out and deceleration scenarios), 1.0 s at 7.2 km/h to 1.6 s at 60 km/h [UNECE157]_ (minimum time gap for ALKS in cars and vans)
+2 s [UNECE157]_ (upper limit for danger in the driver model for Automated Lane Keeping Systems (ALKS), cut-out and deceleration scenarios), 1.0 s at 7.2 km/h to 1.6 s at 60 km/h [UNECE157]_ (minimum time gap for ALKS in cars and vans)
 
 The THW, and HW in one example, are used by regulatory bodies in several countries to express driving recommendations and as a threshold for fines [Junietz2018a]_.
 
