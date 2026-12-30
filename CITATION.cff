@@ -1,0 +1,33 @@
+cff-version: 1.2.0
+message: >-
+  Please cite the article below. To cite a specific version of the website instead,
+  use the BibTeX file under "How to cite" on http://purl.org/criticality-metrics.
+type: software
+title: Criticality Metrics for Automated Vehicles
+authors:
+  - {family-names: Westhofen, given-names: Lukas}
+  - {family-names: Koopmann, given-names: Tjark}
+  - {family-names: Neurohr, given-names: Christian}
+url: http://purl.org/criticality-metrics
+repository-code: https://github.com/lu-w/criticality-metrics
+license: MIT
+preferred-citation:
+  type: article
+  title: "Criticality Metrics for Automated Driving: A Review and Suitability Analysis of the State of the Art"
+  authors:
+    - {family-names: Westhofen, given-names: Lukas}
+    - {family-names: Neurohr, given-names: Christian}
+    - {family-names: Koopmann, given-names: Tjark}
+    - {family-names: Butz, given-names: Martin}
+    - {family-names: Schütt, given-names: Barbara}
+    - {family-names: Utesch, given-names: Fabian}
+    - {family-names: Neurohr, given-names: Birte}
+    - {family-names: Gutenkunst, given-names: Christian}
+    - {family-names: Böde, given-names: Eckard}
+  journal: Archives of Computational Methods in Engineering
+  volume: 30
+  issue: 1
+  start: 1
+  end: 35
+  year: 2023
+  doi: 10.1007/s11831-022-09788-7
