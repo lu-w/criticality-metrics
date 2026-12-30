@@ -21,6 +21,14 @@ Among others, we consider the metrics' target values, scenario types, specificit
   The original content of this website was curated manually by the authors.
   LLMs are now used to support website maintenance, but every change is verified by one of the authors.
 
+How to cite
+~~~~~~~~~~~
+
+There are two ways to cite the content of this website:
+
+* **The original article**, for the review and its results: [Westhofen2023]_. :bibtex:`Westhofen2023.bib`
+* **This website**, for content that is newer than the article. The entry names the current version by its date and Git commit. :bibtex:`criticality-metrics.bib`
+
 Relations between the Metrics
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
