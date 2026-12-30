@@ -48,7 +48,7 @@ High, under the assumption that collisions can be reliably predicted
 Validity
 ~~~~~~~~
 
-No evidence, potentially high for two-actor scenes, medium for more actors when TTB is evaluated under a fixed perspective, but can be increased by aggregating over all actors as at least for one of them, the TTB will be valid. As braking is often a natural human emergency reaction, the TTB can offer insights into human-centric criticality [Adams1994]_. For AVs, steering should be considered too, as it can still avoid a collision at a TTB of zero [Adams1994]_.
+No evidence, potentially high for two-actor scenes, medium for more actors when TTB is evaluated under a fixed perspective, but can be increased by aggregating over all actors as at least for one of them, the TTB will be valid. As braking is often a natural human emergency reaction, the TTB can offer insights into human-centric criticality [Adams1994]_. For AVs, other evasive maneuvers should be considered too, as they can still avoid a collision at a TTB of zero [Adams1994]_.
 
 Sensitivity
 ~~~~~~~~~~~
