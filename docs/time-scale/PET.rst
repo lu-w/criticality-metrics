@@ -62,8 +62,8 @@ Validity
 
 According to Allen, 'conceptually sound descriptor', correlation with collision history was highest, but non-significant [Allen1978]_, possibly reduced if actor bypasses CA for collision avoidance (e.g. emergency braking before reaching CA). Several validation studies exist [Johnsson2018]_, with mixed results:
 
-- Left turns: for left-turning and oncoming motor vehicles, the PET correlates with the actual number of collisions for target values of 1 s and 1.5 s (:math:`R^2` of 0.61 and 0.56), but only weakly from 2 s on (:math:`R^2` of at most 0.17) [Peesapati2013]_. For pedestrians and left-turning vehicles, no correlation with the estimated number of accidents was found [Lord1996]_.
-- Right and left turns with bicyclists: at any target value, the PET agreed neither with a safety ranking of intersections [Johnsson2021]_ nor with a crash model [Johnsson2021b]_, whereas the TTC agreed with both (target value 3 to 4 s).
+- Between motor vehicles: for left-turning and oncoming vehicles, the PET correlates with the actual number of collisions for target values of 1 s and 1.5 s (:math:`R^2` of 0.61 and 0.56), but only weakly from 2 s on (:math:`R^2` of at most 0.17) [Peesapati2013]_.
+- Between turning motor vehicles and pedestrians or bicyclists: validity could not be shown. For pedestrians, the PET did not correlate with the estimated number of accidents [Lord1996]_. For bicyclists, it agreed at no target value with a safety ranking of intersections [Johnsson2021]_ or a crash model [Johnsson2021b]_, whereas the TTC agreed with both (target value 3 to 4 s).
 
 Sensitivity
 ~~~~~~~~~~~
