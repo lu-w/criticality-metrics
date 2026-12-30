@@ -26,7 +26,7 @@ Yes, but only retrospectively
 Target values
 ~~~~~~~~~~~~~
 
-No
+None found
 
 Subject type
 ~~~~~~~~~~~~
@@ -51,7 +51,7 @@ Output scale
 Reliability
 ~~~~~~~~~~~
 
-No evidence, potentially medium, due to the nominal nature of the conflict definition, which leads to fluctuations if vehicles exist close the boundaries of personal space
+No evidence, potentially medium, due to the nominal nature of the conflict definition, which leads to fluctuations if vehicles exist close to the boundaries of personal space
 
 Validity
 ~~~~~~~~
@@ -66,7 +66,7 @@ No evidence, potentially medium, as already a single safe space violation can le
 Specificity
 ~~~~~~~~~~~
 
-No evidence, potentially medium, as multiple safe space violations are associated but with but not necessarily causative for accidents
+No evidence, potentially medium, as multiple safe space violations are associated with, but not necessarily causative for, accidents
 
 Prediction model
 ~~~~~~~~~~~~~~~~

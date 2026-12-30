@@ -57,7 +57,7 @@ Medium, a small distance to front does not always imply high criticality, but is
 Sensitivity
 ~~~~~~~~~~~
 
-High, as indicated by the use of HW in legislation [Junietz2018a]_, most critical situations do imply small distance to front for at least one involved actors
+High, as indicated by the use of HW in legislation [Junietz2018a]_, most critical situations do imply small distance to front for at least one involved actor
 
 Specificity
 ~~~~~~~~~~~

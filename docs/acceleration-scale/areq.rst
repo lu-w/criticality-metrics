@@ -76,7 +76,7 @@ High, as most critical situations between two actors impose a high required acce
 Specificity
 ~~~~~~~~~~~
 
-Medium, as there exists situations with intersecting paths of actors, but planned trajectory is deviating (e.g. turning maneuvers)
+Medium, as there exist situations with intersecting paths of actors, but planned trajectory is deviating (e.g. turning maneuvers)
 
 Prediction model
 ~~~~~~~~~~~~~~~~

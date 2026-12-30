@@ -30,7 +30,7 @@ The transition probabilities can then be used to obtain the probability distribu
         p([t_k, t_{k+1}]) = \Phi^\alpha([0,T]) \cdot p(t_k)
 
 again simplified for readability.
-Behaviors of other actor are modeled as Markov chains on the control input space of the motion models.
+Behaviors of other actors are modeled as Markov chains on the control input space of the motion models.
 Due to the discretization of the state space, we can approximate the lateral deviation by a piecewise constant function and thus we can define intervals :math:`D_f` where said function is constant.
 This leads to a lateral position probability of
 

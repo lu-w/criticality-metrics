@@ -8,7 +8,7 @@ The TCI metric models criticality using an optimization problem [Junietz2018]_.
 The task is to find a minimum difficulty value, i.e. how demanding even the easiest option for the vehicle will be under a set of physical and regulatory constraints. 
 For example, if the constraint is to avoid obstacles, then driving straight towards an obstacle and being only a few seconds away requires a large change in steering angle and acceleration to satisfy the constraint of collision avoidance.
 
-Here, the possible set of vehicle actions are not only constrained by physically possible behavior; it additionally shall adhere to a mathematically modeled set of requirements.
+Here, the possible set of vehicle actions is not only constrained by physically possible behavior; it additionally shall adhere to a mathematically modeled set of requirements.
 Said requirements are based on the necessary longitudinal (:math:`a_x`) and lateral acceleration (:math:`a_y`) to avoid collisions as well as the margin ('reserve') for corrections in speed (:math:`R_x`) and course angle (:math:`R_y`).
 Since both :math:`R_x` and :math:`R_y` are dependent on :math:`a_x` and :math:`a_y`, it suffices to minimize the combined function w.r.t. :math:`a_x` and :math:`a_y`.
 The requirements include concepts such as holding a safe following distance and maximizing distance to obstacles.

@@ -9,7 +9,7 @@ The WTTC metric extends the usual :doc:`TTC<TTC>` by considering multiple traces
 .. math::
 		\mathit{WTTC}(A_1,A_2,t)  = \min_{p_1 \in \mathit{Tr}_1(t), p_2 \in \mathit{Tr}_2(t)}  (\{ \tilde{t} \ge 0 \,\mid\, d(p_1(t+\tilde{t}),p_2(t+\tilde{t})) = 0 \} \cup \{ \infty \}),
 
-where :math:`\mathit{Tr}_1(t)` resp. :math:`\mathit{Tr}_2(t)` denotes the set of all possible trajectories available to actor :math:`A_1` resp. :math:`A_2` at time :math:`t`, as constraint by the employed DMM.
+where :math:`\mathit{Tr}_1(t)` resp. :math:`\mathit{Tr}_2(t)` denotes the set of all possible trajectories available to actor :math:`A_1` resp. :math:`A_2` at time :math:`t`, as constrained by the employed DMM.
 Similar to the TTC, the WTTC can be extended to multi-actor scenarios.
 Defined by Wachenfeld et al. [Wachenfeld2016]_, it excels in selective data recording and data filtering applications.
 

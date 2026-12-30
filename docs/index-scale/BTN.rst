@@ -8,7 +8,7 @@ For actor :math:`A_1`, the BTN [Jansson2005]_ is defined as the :doc:`required l
 .. math::
 		\mathit{BTN}(A_1,A_2,t) = \frac{{a}_{\mathit{long,req}}(A_1,A_2,t)}{a_{1,\mathit{long,min}}(t)}\,.
 
-By definition, a BTN :math:`\ge 1` indicates that a braking maneuver performed by the actor cannot avoid an impeding accident under the assumed DMM.
+By definition, a BTN :math:`\ge 1` indicates that a braking maneuver performed by the actor cannot avoid an impending accident under the assumed DMM.
 An extension of BTN to multiple actors is proposed by Eidehall [Eidehall2011]_.
 
 A special case of the BTN is known as the Deceleration-based Surrogate Safety Measure (DSSM).

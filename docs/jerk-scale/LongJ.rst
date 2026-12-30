@@ -11,7 +11,7 @@ For the longitudinal direction, the measure can simply be formulated as
 		\mathit{LongJ}(A_1,t) = j_{1,\mathit{long}}(t).
 
 One of the main applications of the measure is the assessment of driving states.
-Using the jerk, it possible to discern different classes of driving styles, e.g. comfortable, angry, anxious, and risky modes [Bellem2018]_ [Feng2017]_.
+Using the jerk, it is possible to discern different classes of driving styles, e.g. comfortable, angry, anxious, and risky modes [Bellem2018]_ [Feng2017]_.
 Ambros et al. derived an indicator using the longitudinal jerk for the safety of a horizontal curve [Ambros2019]_.
 Another important application area are trains and buses, where for standing passengers, the jerk enables an analysis of their reaction capabilities on the maneuver, e.g. during a change of tracks of a train [Powell2015]_.
 

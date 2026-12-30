@@ -65,8 +65,8 @@ Prediction model
 
 Time window
 ^^^^^^^^^^^
-unbound, but usefulness depends on DMM
+Unbound, but usefulness depends on DMM
 
 Time mode
 ^^^^^^^^^
-linear time
+Linear time

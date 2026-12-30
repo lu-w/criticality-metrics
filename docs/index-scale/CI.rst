@@ -13,7 +13,7 @@ For this, the estimated kinetic energy that would have been released assuming a 
 where the denominator is a collision probability estimation.
 
 Therefore, it is proposed that the actual collision probability is proportional to :math:`e^{- \beta \mathit{PET}(A_1, A_2, \mathit{CA})}` with :math:`\beta` being a calibration factor dependent on the scenario factors, e.g. country, road geometry, or visibility and :math:`[\beta] = \text{s}^{-1}`.
-The nominator represents a collision severity measure, where :math:`\alpha \in [0,1]` is again a calibration factor for the proportion of energy that is transferred from the vehicle's body to its passengers and :math:`\Delta K_e` is the predicted absolute change in kinetic energy before and after the predicted collision.
+The numerator represents a collision severity measure, where :math:`\alpha \in [0,1]` is again a calibration factor for the proportion of energy that is transferred from the vehicle's body to its passengers and :math:`\Delta K_e` is the predicted absolute change in kinetic energy before and after the predicted collision.
 
 :math:`\Delta K_e` is estimated based on the masses as well as velocities and angles at time of entering (:math:`A_2`) resp. exiting (:math:`A_1`) the conflict area.
 
@@ -28,12 +28,12 @@ None, since PET can only be determined a-posteriori
 Target values
 ~~~~~~~~~~~~~
 
-None given
+None found
 
 Subject type
 ~~~~~~~~~~~~
 
-Any two actors, but most suitable for road vehicles (automated and humans)
+Any two actors, but most suitable for road vehicles (automated and human)
 
 Scenario type
 ~~~~~~~~~~~~~

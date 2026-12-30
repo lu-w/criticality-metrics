@@ -6,7 +6,7 @@ Description
 
 The SP is a part of the Safety Force Field (SFF) framework, which proposes a method to compute safe control policies on a collision-avoidance level.
 Conceptually, the SFF tries to identify, under the assumption of all actors conducting some safe control policy (e.g. an emergency brake), whether there can exist a conflict [Nister2019]_.
-To measure how unsafe w.r.t to collision avoidance a situation is, SFF uses SP as a numeric valuation.
+To measure how unsafe w.r.t. collision avoidance a situation is, SFF uses SP as a numeric valuation.
 
 SFF assumes that each actor :math:`A_1 \in \mathcal{A}` has a set of safe control policies, :math:`S_1`.
 Each safe control policy :math:`s \in S_1` brings an actor :math:`A_1` to a full stop in finite time.
@@ -30,7 +30,7 @@ The authors state the following exemplary safety potential for some :math:`k \in
 .. math::
 		\mathit{SP}(A_1, A_2, t) = \rho_{1,2} = \| (t_\mathit{stop}(A_1) - t_\mathit{int}, t_\mathit{stop}(A_2) - t_\mathit{int}) \|_k
 
-where :math:`t_{int}` is the the earliest intersection time when continuing the current situation under some model, and :math:`t_\mathit{stop}(A_i)` is the time of full stop of :math:`A_i` after applying a safety procedure.
+where :math:`t_{int}` is the earliest intersection time when continuing the current situation under some model, and :math:`t_\mathit{stop}(A_i)` is the time of full stop of :math:`A_i` after applying a safety procedure.
 
 Note that this framework can be extended with various more complex safety potentials [Nister2019]_.
 Downstream, SFF uses the gradient of the safety potential to optimize for a safe control policy, if necessary.
@@ -46,7 +46,7 @@ Yes
 Target values
 ~~~~~~~~~~~~~
 
-No
+None found
 
 Subject type
 ~~~~~~~~~~~~

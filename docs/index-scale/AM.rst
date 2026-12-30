@@ -68,7 +68,7 @@ Low, as all critical non-accidents are missed
 Specificity
 ~~~~~~~~~~~
 
-Maximal as all accidents are critical
+Maximal, as all accidents are critical
 
 Prediction model
 ~~~~~~~~~~~~~~~~
