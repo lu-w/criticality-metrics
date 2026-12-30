@@ -25,7 +25,7 @@ WEBSITE_FILE = "criticality-metrics.bib"
 
 WEBSITE_ENTRY = r"""@misc{{CriticalityMetricsWebsite,
   author       = {{{authors}}},
-  title        = {{Criticality Metrics for Automated Vehicles}},
+  title        = {{Criticality Metrics for Automated Driving}},
   year         = {{{year}}},
   howpublished = {{\url{{http://purl.org/criticality-metrics}}}},
   note         = {{Version of {day}, commit \href{{{repository}/tree/{commit}}}{{{short_commit}}}}}

@@ -37,7 +37,7 @@ For describing the criticality metrics, we use several abbreviations:
 ============  ==============================
 Abbreviation  Meaning
 ============  ==============================
-AV            Automated Vehicle
+AD            Automated Driving
 VRU           Vulnerable Road User
 ODD			  Operational Design Domain
 ACC           Adaptive Cruise Control

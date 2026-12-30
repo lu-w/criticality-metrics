@@ -3,7 +3,7 @@ message: >-
   Please cite the article below. To cite a specific version of the website instead,
   use the BibTeX file under "How to cite" on http://purl.org/criticality-metrics.
 type: software
-title: Criticality Metrics for Automated Vehicles
+title: Criticality Metrics for Automated Driving
 authors:
   - {family-names: Westhofen, given-names: Lukas}
   - {family-names: Koopmann, given-names: Tjark}

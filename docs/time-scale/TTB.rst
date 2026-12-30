@@ -48,7 +48,7 @@ High, under the assumption that collisions can be reliably predicted
 Validity
 ~~~~~~~~
 
-No evidence, potentially high for two-actor scenes, medium for more actors when TTB is evaluated under a fixed perspective, but can be increased by aggregating over all actors as at least for one of them, the TTB will be valid. As braking is often a natural human emergency reaction, the TTB can offer insights into human-centric criticality [Adams1994]_. For AVs, other evasive maneuvers should be considered too, as they can still avoid a collision at a TTB of zero.
+No evidence, potentially high for two-actor scenes, medium for more actors when TTB is evaluated under a fixed perspective, but can be increased by aggregating over all actors as at least for one of them, the TTB will be valid. As braking is often a natural human emergency reaction, the TTB can offer insights into human-centric criticality [Adams1994]_. For AD, other evasive maneuvers should be considered too, as they can still avoid a collision at a TTB of zero.
 
 Sensitivity
 ~~~~~~~~~~~
@@ -58,7 +58,7 @@ High, but depends on the DMM: if no collisions are predicted for critical scenar
 Specificity
 ~~~~~~~~~~~
 
-High for humans, as braking is a key choice in human reaction [Adams1994]_; medium for AVs as non-braking maneuvers can often avoid a critical situation, even if TTB :math:`\leq0` [Adams1994]_
+High for humans, as braking is a key choice in human reaction [Adams1994]_; medium for AD as non-braking maneuvers can often avoid a critical situation, even if TTB :math:`\leq0` [Adams1994]_
 
 Prediction model
 ~~~~~~~~~~~~~~~~
