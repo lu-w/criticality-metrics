@@ -41,7 +41,7 @@ Yes
 Target values
 ~~~~~~~~~~~~~
 
-1 s [Hayward1972]_, 1.5 s [Huber2020]_ [Sacchi2016]_ [ElBasyouny2013]_, 3 s [Autey2012]_ (all data separation), 1.22 s [Junietz2018a]_ (threshold for critical), 2 s [UNECE157]_ (upper limit for danger in the driver model for Automated Lane Keeping Systems (ALKS), cut-in scenario), 3 to 4 s [Johnsson2021b]_ (bicyclists and turning motor vehicles at signalized intersections, indirect validation against a crash model), 4.5 s [Lu2021]_ (separation of two severity groups, low precision)
+1 s [Hayward1972]_, 1.5 s [Huber2020]_ [Sacchi2016]_ [ElBasyouny2013]_, 3 s [Autey2012]_ (all data separation), 1.22 s [Junietz2018a]_ (threshold for critical), 2 s [UNECE157]_ (upper limit for danger in the driver model for Automated Lane Keeping Systems, cut-in scenario), 3 to 4 s [Johnsson2021b]_ (bicyclists and turning motor vehicles at signalized intersections, indirect validation against a crash model), 4.5 s [Lu2021]_ (separation of two severity groups, low precision)
 
 Subject type
 ~~~~~~~~~~~~
