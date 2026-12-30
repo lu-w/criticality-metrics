@@ -4,7 +4,7 @@ Time To Closest Encounter (TTCE)
 Description
 -----------
 
-The TTCE is a distance-dependent risk indicator, which generalizes the concept of the TTC to the non-collision case [Eggert2014]_.
+The TTCE is a distance-dependent risk indicator, which generalizes the concept of the :doc:`TTC<TTC>` to the non-collision case [Eggert2014]_.
 At time :math:`t`, the TTCE measures the time :math:`\tilde{t}>0` for which the distance to other actors in a scenario becomes minimal.
 The corresponding minimal distance is given by the :doc:`Distance of Closest Encounter (DCE)</distance-scale/DCE>`. The formula is
 

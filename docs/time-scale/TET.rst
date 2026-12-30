@@ -4,7 +4,7 @@ Time Exposed TTC (TET)
 Description
 -----------
 
-The TET metric builds on the TTC together with a target value :math:`\tau` and is defined for a scenario as
+The TET metric builds on the :doc:`TTC<TTC>` together with a target value :math:`\tau` and is defined for a scenario as
 
 .. math::
 		\mathit{TET}(A_1,A_2,\tau) = \int_{t_0}^{t_e} \mathbf{1}_{\mathit{TTC}(A_1,A_2,t) \le \tau}\mathrm{dt}

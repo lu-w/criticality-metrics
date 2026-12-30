@@ -4,7 +4,7 @@ Worst Time To Collision (WTTC)
 Description
 -----------
 
-The WTTC metric extends the usual TTC by considering multiple traces of actors as predicted by an over-approximating DMM, i.e.
+The WTTC metric extends the usual :doc:`TTC<TTC>` by considering multiple traces of actors as predicted by an over-approximating DMM, i.e.
 
 .. math::
 		\mathit{WTTC}(A_1,A_2,t)  = \min_{p_1 \in \mathit{Tr}_1(t), p_2 \in \mathit{Tr}_2(t)}  (\{ \tilde{t} \ge 0 \,\mid\, d(p_1(t+\tilde{t}),p_2(t+\tilde{t})) = 0 \} \cup \{ \infty \}),

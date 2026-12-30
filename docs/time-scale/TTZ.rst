@@ -10,7 +10,7 @@ Defined by Várhelyi et al., TTZ measures the time until an actor :math:`A_1` re
 		\mathit{TTZ}(A_1,\mathit{CA},t)  = \min \; (\{ \tilde{t} \ge 0 \,\mid\, d(p_1(t+\tilde{t}), p_{\mathit{CA}}(t+\tilde{t})) = 0 \} \cup\ \{ \infty \}).
 
 Note that this concept can be further generalized to a Time To Object (TTO) metric for arbitrary moving or non-moving objects and conflict areas.
-For moving objects, this generalization coincides with the TTC.
+For moving objects, this generalization coincides with the :doc:`TTC<TTC>`.
 
 Properties
 ----------

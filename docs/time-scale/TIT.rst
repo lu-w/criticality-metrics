@@ -4,7 +4,7 @@ Time Integrated TTC (TIT)
 Description
 -----------
 
-Similar to the TET, the TIT [Minderhoud2001]_ is a scenario level metric based on the TTC and is given as
+Similar to the :doc:`TET<TET>`, the TIT [Minderhoud2001]_ is a scenario level metric based on the :doc:`TTC<TTC>` and is given as
 
 .. math::
 		\mathit{TIT}(A_1,A_2,\tau) = \int_{t_0}^{t_e} \mathbf{1}_{\mathit{TTC}(A_1,A_2,t) \le \tau}(\tau - \mathit{TTC}(A_1,A_2,t)) \mathrm{dt}.

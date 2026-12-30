@@ -3,7 +3,7 @@ Brake Threat Number (BTN)
 
 Description
 -----------
-For actor :math:`A_1`, the BTN [Jansson2005]_ is defined as the required longitudinal acceleration imposed on actor :math:`A_1` by actor :math:`A_2` at time :math:`t`, divided by the longitudinal acceleration that is at most available to :math:`A_1` in that scene, i.e.
+For actor :math:`A_1`, the BTN [Jansson2005]_ is defined as the :doc:`required longitudinal acceleration</acceleration-scale/alongreq>` imposed on actor :math:`A_1` by actor :math:`A_2` at time :math:`t`, divided by the longitudinal acceleration that is at most available to :math:`A_1` in that scene, i.e.
 
 .. math::
 		\mathit{BTN}(A_1,A_2,t) = \frac{{a}_{\mathit{long,req}}(A_1,A_2,t)}{a_{1,\mathit{long,min}}(t)}\,.

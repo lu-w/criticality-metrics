@@ -17,7 +17,7 @@ Moreover, depending on the definition of CA, a PET of 0 might not indicate an ac
 
 Allen et al. also introduce two semi-predictive versions of the PET, called Gap Time (GT) and Initially Attempted Post Encroachment Time (IAPE), which inherit the properties of PET and are not considered any further here [Allen1978]_.
 Both metrics, GT and IAPE, measure :math:`t_{\text{exit}}(A_1,\mathit{CA})` and predict :math:`t_{\text{entry}}(A_2,\mathit{CA})` at different points in time using a constant velocity model.
-Therefore, they can be seen as an evaluation of the PrET at a specific time point.
+Therefore, they can be seen as an evaluation of the :doc:`PrET<PrET>` at a specific time point.
 
 Properties
 ----------
