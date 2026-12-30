@@ -1,5 +1,7 @@
 /* The authors, directly below the title of the start page. */
 h1:has(+ .page-authors) {
+  /* Small enough for the title to fit in one line */
+  font-size: 2.1em;
   margin-bottom: 0.5rem;
 }
 

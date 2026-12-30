@@ -11,6 +11,7 @@ extensions = ["author_list", "last_updated", "property_table", "linked_figure", 
 html_theme = "furo"
 html_title = "Criticality Metrics"
 html_static_path = ["_static"]
+html_css_files = ["info-boxes.css"]
 # The BibTeX files are copied to the root folder of the website
 html_extra_path = ["_citation"]
 

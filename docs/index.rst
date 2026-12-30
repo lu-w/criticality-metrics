@@ -4,30 +4,19 @@
 Criticality Metrics for Automated Vehicles
 ==========================================
 
-Introduction
-~~~~~~~~~~~~
-
 This page depicts the main results of the publication [Westhofen2023]_ and provides descriptions and evaluations of criticality metrics for automated vehicles.
 
-The descriptions and assessments arose from a systematic suitability analysis, which is described in detail in the reference.
-It considers multiple properties that were deemed relevant for a broad albeit abstract set of applications the authors have observed criticality metrics being used in.
-Among others, we consider the metrics' target values, scenario types, specificities, and sensitivity.
+.. container:: info-boxes
 
-.. note::
-  Please note that when applying one or multiple of the described metrics in a practical, concrete setting, a detailed analysis of the specific application at hand is mandatory.
+  .. admonition:: How to cite
 
-.. admonition:: Use of LLMs
+    * **Article**, for the review and its results: [Westhofen2023]_. :bibtex:`Westhofen2023.bib`
+    * **Website**, for newer content, with the date and Git commit of the current version. :bibtex:`criticality-metrics.bib`
 
-  The original content of this website was curated manually by the authors.
-  LLMs are now used to support website maintenance, but every change is verified by one of the authors.
+  .. admonition:: Use of LLMs
 
-How to cite
-~~~~~~~~~~~
-
-There are two ways to cite the content of this website:
-
-* **The original article**, for the review and its results: [Westhofen2023]_. :bibtex:`Westhofen2023.bib`
-* **This website**, for content that is newer than the article. The entry names the current version by its date and Git commit. :bibtex:`criticality-metrics.bib`
+    The original content of this website was curated manually by the authors.
+    LLMs are now used to support website maintenance, but every change is verified by one of the authors.
 
 Relations between the Metrics
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
@@ -111,7 +100,11 @@ Symbol                                Meaning
 Property Definitions
 ~~~~~~~~~~~~~~~~~~~~
 
-Each metric is assessed with respect to the following properties, which are defined in detail in Section 4.1 of [Westhofen2023]_:
+The descriptions and assessments arose from a systematic suitability analysis, which is described in detail in [Westhofen2023]_.
+It considers multiple properties that were deemed relevant for a broad albeit abstract set of applications the authors have observed criticality metrics being used in.
+Among others, we consider the metrics' target values, scenario types, specificities, and sensitivity.
+
+Each metric is assessed with respect to the following properties, which are defined in detail in Section 4.1 of the article:
 
 .. list-table::
   :header-rows: 1
