@@ -8,7 +8,15 @@ the table never has to be edited by hand:
 * The columns are the headings below "Properties", in order of first appearance.
 
 A property that is missing on a metric page yields a build warning and an empty cell.
+
+Validity texts are shortened to their first sentence, followed by a link to the full text.
+
+Above the table, the metrics can be filtered. The groups of each filter are derived from
+the texts of the metric pages, see FILTERS. A text that fits no group yields a build warning.
 """
+
+import re
+from html import escape
 
 from docutils import nodes
 from sphinx.transforms.post_transforms import SphinxPostTransform
@@ -18,6 +26,37 @@ from sphinx.util.docutils import SphinxDirective
 logger = logging.getLogger(__name__)
 
 PROPERTIES_TITLE = "Properties"
+SHORTENED_PROPERTY = "Validity"
+
+# The end of a sentence, but not of an abbreviation such as in "e.g. TTC".
+SENTENCE_END = re.compile(r"(?<!e\.g)(?<!i\.e)(?<!w\.r\.t)(?<!cf)(?<!resp)(?<!al)\.(?=\s+[A-Z])")
+
+# Each filter has a name, a label, a property, and its groups. A group has a name, a label,
+# and a pattern that is searched in the text of the property. A metric can be in several groups.
+FILTERS = [
+    ("runtime", "Run-time capability", "Run-time capability", [
+        ("yes", "Yes", r"^Yes(?!, (but|with))"),
+        ("restricted", "With restrictions", r"^(Yes, (but|with)|Depends|Theoretically)"),
+        ("no", "No", r"^No"),
+    ]),
+    ("scenario", "Scenario type", "Scenario type", [
+        ("following", "Car following", r"[Cc]ar following"),
+        ("conflict-area", "Conflict area", r"conflict area"),
+        # BTN and STN refer to the required acceleration, which has this scenario type.
+        ("intersecting", "Intersecting predicted paths", r"^(Intersecting|Same as)"),
+        ("overlapping", "Overlapping predicted trajectories", r"^Overlapping"),
+        ("crossing", "Pedestrian crossing", r"pedestrian crossing"),
+        ("any", "Any scenario", r"^Any( scenario)?(,|$)"),
+        ("other", "Other", r"^(Depends|Mainly|Mostly|RSS|Any (involving|for whose|scenario for))"),
+    ]),
+    ("mode", "Time mode", "Prediction model", [
+        # PRI refers to the TTZ, which has linear time.
+        ("linear", "Linear time", r"(?<!e\.g\. )[Ll]inear time|^Same as TTZ"),
+        ("branching", "Branching time", r"[Bb]ranching time"),
+        ("depends", "Depends on another metric", r"Depends on (the underlying metric, e\.g\.|prediction model)"),
+        ("none", "No prediction", r"^None"),
+    ]),
+]
 
 
 class property_table(nodes.General, nodes.Element):
@@ -43,6 +82,29 @@ def content(section):
     return [child for child in section.children if not isinstance(child, skipped)]
 
 
+def text_of(section):
+    """The text of a section and its subsections in one line, without the section's title."""
+    parts = [child.astext() for child in section.children if not isinstance(child, nodes.title)]
+    return " ".join(" ".join(parts).split())
+
+
+def shorten(cell):
+    """Cuts a cell after its first sentence. Returns whether anything was removed."""
+    first = cell[0]
+    removed = len(cell) > 1
+    del cell[1:]
+    if not isinstance(first, nodes.paragraph):
+        return removed
+    for position, child in enumerate(first.children):
+        end = SENTENCE_END.search(child) if isinstance(child, nodes.Text) else None
+        if end:
+            kept = first.children[:position] + [nodes.Text(child[:end.end()])]
+            first.clear()
+            first.extend(kept)
+            return True
+    return removed
+
+
 def title_of(section):
     return section.next_node(nodes.title)
 
@@ -55,10 +117,33 @@ class PropertyTableTransform(SphinxPostTransform):
     def run(self, **kwargs):
         for placeholder in list(self.document.findall(property_table)):
             if self.app.builder.format == "html":
-                placeholder.replace_self(self.build_table())
+                placeholder.replace_self([self.build_filters(), self.build_table()])
             else:
                 text = "This table is only available in the online version."
                 placeholder.replace_self(nodes.paragraph("", text))
+
+    def build_filters(self):
+        """The filters are hidden until the script takes over, as they need JavaScript."""
+        html = ['<form class="property-filters" hidden>']
+        for name, label, _, groups in FILTERS:
+            html.append('<label>{} <select name="{}">'.format(escape(label), name))
+            html.append('<option value="">All</option>')
+            for group, group_label, _ in groups:
+                html.append('<option value="{}-{}">{}</option>'.format(name, group, escape(group_label)))
+            html.append("</select></label>")
+        html.append('<button type="reset">Reset</button> <output></output></form>')
+        return nodes.raw("", "\n".join(html), format="html")
+
+    def groups_of(self, docname, properties):
+        """The groups of a metric in all filters, as class names for its table row."""
+        texts = {title_of(prop).astext(): text_of(prop) for prop in subsections(properties)}
+        names = []
+        for name, _, prop, groups in FILTERS:
+            found = [name + "-" + group for group, _, pattern in groups if re.search(pattern, texts.get(prop, ""))]
+            if not found:
+                logger.warning("property '%s' fits no filter group", prop, location=docname)
+            names += found
+        return names
 
     def build_table(self):
         columns = []
@@ -70,12 +155,13 @@ class PropertyTableTransform(SphinxPostTransform):
                 cells[name] = self.property_cell(docname, prop)
                 if name not in columns:
                     columns.append(name)
-            metrics.append((docname, self.metric_cell(docname, page, properties), cells))
+            groups = self.groups_of(docname, properties)
+            metrics.append((docname, self.metric_cell(docname, page, properties), cells, groups))
 
         header = nodes.row("", *[self.entry([nodes.paragraph("", name)]) for name in ["Metric"] + columns])
         body = nodes.tbody()
-        for docname, metric, cells in metrics:
-            row = nodes.row("", self.entry(metric))
+        for docname, metric, cells, groups in metrics:
+            row = nodes.row("", self.entry(metric), classes=groups)
             for name in columns:
                 if not cells.get(name):
                     logger.warning("property '%s' is missing or empty", name, location=docname)
@@ -115,6 +201,10 @@ class PropertyTableTransform(SphinxPostTransform):
     def property_cell(self, docname, prop):
         """The text of a property, followed by its labeled subsections, such as the time window."""
         cell = self.copy(docname, content(prop))
+        if title_of(prop).astext() == SHORTENED_PROPERTY and cell and shorten(cell):
+            uri = self.app.builder.get_relative_uri(self.env.docname, docname) + "#" + prop["ids"][0]
+            more = nodes.reference("", "more", internal=True, refuri=uri)
+            cell[0] += [nodes.Text(" ("), more, nodes.Text(")")]
         for sub in subsections(prop):
             label = nodes.strong("", title_of(sub).astext() + ": ")
             parts = self.copy(docname, content(sub))
@@ -148,4 +238,5 @@ def setup(app):
     app.add_directive("property-table", PropertyTableDirective)
     app.add_post_transform(PropertyTableTransform)
     app.add_css_file("property-table.css")
+    app.add_js_file("property-table.js", loading_method="defer")
     return {"parallel_read_safe": True, "parallel_write_safe": True}
