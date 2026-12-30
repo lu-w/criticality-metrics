@@ -1,0 +1,49 @@
+/* Black and dark gray in the SVG file become the text color, so that the figure fits the dark theme. */
+.linked-figure {
+  margin: 1.5rem 0;
+}
+
+.linked-figure svg {
+  display: block;
+  width: 100%;
+  min-width: 42rem;
+  height: auto;
+  fill: currentColor;
+}
+
+.linked-figure svg [stroke="#000"],
+.linked-figure svg [stroke="#404040"] {
+  stroke: currentColor;
+}
+
+.linked-figure svg [fill="#000"],
+.linked-figure svg [fill="#404040"] {
+  fill: currentColor;
+}
+
+/* The dots behind the metrics without a prediction model */
+.linked-figure svg pattern g {
+  fill: currentColor;
+  opacity: 0.3;
+}
+
+/* On small screens, the figure scrolls sideways instead of becoming unreadable. */
+.linked-figure-scroll {
+  overflow-x: auto;
+}
+
+.linked-figure svg a {
+  fill: var(--color-link);
+}
+
+.linked-figure svg a:hover rect,
+.linked-figure svg a:focus rect {
+  fill: var(--color-link);
+  fill-opacity: 0.2;
+}
+
+.linked-figure figcaption {
+  margin-top: 0.5rem;
+  font-size: var(--font-size--small);
+  color: var(--color-foreground-secondary);
+}

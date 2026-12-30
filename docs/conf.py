@@ -6,7 +6,7 @@ sys.path.insert(0, str(Path(__file__).parent / "_ext"))
 project = "Criticality Metrics"
 author = "Lukas Westhofen et al."
 
-extensions = ["author_list", "last_updated", "property_table", "report_error"]
+extensions = ["author_list", "last_updated", "property_table", "linked_figure", "report_error"]
 
 html_theme = "furo"
 html_title = "Criticality Metrics"
