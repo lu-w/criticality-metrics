@@ -65,7 +65,7 @@ Medium, comparable to HW with additional consideration of velocity
 Validity
 ~~~~~~~~
 
-Medium, comparable to HW with additional consideration of velocity. Under constant velocity, the THW equals the TTC for a standing lead vehicle and is thus a partial worst-case TTC [Westhofen2026]_. Its use in legislation for imposing fines further indicates its validity [Vogel2003]_. The perceived criticality of a given THW depends on the velocity [Tscharn2018]_.
+Medium, comparable to HW with additional consideration of velocity. Under constant velocity, the THW equals the TTC for a standing lead vehicle and is thus a partial worst-case TTC [Westhofen2026]_. Its use in legislation for imposing fines further indicates some validity [Vogel2003]_. The perceived criticality of a given THW depends on the velocity [Tscharn2018]_.
 
 Sensitivity
 ~~~~~~~~~~~
