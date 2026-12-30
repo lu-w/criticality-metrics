@@ -5,7 +5,7 @@ Description
 -----------
 
 The Responsibility Sensitive Safety (RSS) framework is designed to formally guarantee safety during an automated vehicle's drive.
-It was developed to reflect a sound interpretation of law that leads to a efficient and verifiable AV behavior [Shalev-Shwartz2017]_.
+It was developed to reflect a sound interpretation of law that leads to an efficient and verifiable AV behavior [Shalev-Shwartz2017]_.
 To approach this goal, RSS states a set of mathematical rules.
 
 For this, the safe lateral and longitudinal distances :math:`d_\mathit{min}^\mathit{lat}` and :math:`d_\mathit{min}^\mathit{long}` are formalized, depending on the current road geometry. 
@@ -64,7 +64,7 @@ Output scale
 Reliability
 ~~~~~~~~~~~
 
-Medium, the nominal nature of the metric's scale can lead to fluctuations if vehicles exist close the boundaries of the safe distances
+Medium, the nominal nature of the metric's scale can lead to fluctuations if vehicles exist close to the boundaries of the safe distances
 
 Validity
 ~~~~~~~~

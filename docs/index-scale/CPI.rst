@@ -4,7 +4,7 @@ Crash Potential Index (CPI)
 Description
 -----------
 
-The CPI is a scenario-level metric and calculates the average probability that a vehicle can not avoid a collision by deceleration.
+The CPI is a scenario-level metric and calculates the average probability that a vehicle cannot avoid a collision by deceleration.
 It sums over the probabilities that a given vehicle's :doc:`required longitudinal acceleration</acceleration-scale/alongreq>` :math:`{a}_{\mathit{long,req}}` exceeds its :math:`a_{\mathit{long},\mathit{min}}` for each time point and normalizes the value over the length of the scenario [Cunto2007]_ [Cunto2008]_.
 The target value :math:`a_{\mathit{long},\mathit{min}}` is assumed to be normally distributed and dependent on factors such as road surface material and vehicle brakes.
 While originally defined in discrete time, the CPI for a scenario can be defined in continuous time as

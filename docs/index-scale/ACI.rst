@@ -9,7 +9,7 @@ First, a probabilistic causal model of the scenario type under consideration is 
 
 The concrete outcomes are represented by the tree's leaf nodes :math:`L_j`.
 Every leaf node has a value :math:`C_{L_j}` which is 0 in case of no collision and 1 in case of a collision.
-None-leaf nodes in the tree represent conditions which may occur during the scenario.
+Non-leaf nodes in the tree represent conditions which may occur during the scenario.
 Similar to CPI, the conditions are defined based on other metrics, e.g. the current stopping time of the lead vehicle being smaller than a lognormally distributed reaction time.
 The collision risk :math:`\mathit{CR}_{L_j}(S)` of a leaf node :math:`L_j` given a scene :math:`S` is hence represented by :math:`\mathit{CR}_{L_j}(S) = P(L_j) \cdot C_{L_j}`, where :math:`P(L_j)` is the probability of satisfying all conditions necessary to reach :math:`L_j` in the collision tree, when given the current conditions in the scene :math:`S`.
 

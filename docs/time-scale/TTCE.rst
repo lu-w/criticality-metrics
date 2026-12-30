@@ -50,7 +50,7 @@ Output scale
 Reliability
 ~~~~~~~~~~~
 
-No evidence, potentially higher than TTC, as the DMM is not constraint to a predict a collision
+No evidence, potentially higher than TTC, as the DMM is not constrained to predict a collision
 
 Validity
 ~~~~~~~~

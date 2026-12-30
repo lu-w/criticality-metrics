@@ -36,7 +36,7 @@ Depends on model and inputs used
 Target values
 ~~~~~~~~~~~~~
 
-4.5s [Rakha2011]_ (for left-turn)
+4.5 s [Rakha2011]_ (for left-turn)
 
 Subject type
 ~~~~~~~~~~~~

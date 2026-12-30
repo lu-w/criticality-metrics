@@ -10,7 +10,7 @@ Similar to the :doc:`BTN<BTN>`, for two actors at time :math:`t`, the STN [Janss
 .. math::
 		\mathit{STN}(A_1,A_2,t) = \frac{{a}_{\mathit{lat,req}}(A_1,A_2,t)}{a_{1,\mathit{lat,min}}(t)}.
 
-By definition, an STN :math:`\ge 1` indicates that a lateral maneuver performed by the actor cannot avoid an impeding accident.
+By definition, an STN :math:`\ge 1` indicates that a lateral maneuver performed by the actor cannot avoid an impending accident.
 
 Properties
 ----------

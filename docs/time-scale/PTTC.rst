@@ -1,10 +1,10 @@
-PTTC (Potential Time To Collision)
+Potential Time To Collision (PTTC)
 ==================================
 
 Description
 -----------
 
-The PTTC metric, as proposed by Wakabayashi et al. [Wakabayashi2003]_, constraints the general :doc:`TTC<TTC>` metric by assuming constant velocity of :math:`A_1` and constant deceleration of :math:`A_2` in a car following scenario, where :math:`A_1` is following :math:`A_2`.
+The PTTC metric, as proposed by Wakabayashi et al. [Wakabayashi2003]_, constrains the general :doc:`TTC<TTC>` metric by assuming constant velocity of :math:`A_1` and constant deceleration of :math:`A_2` in a car following scenario, where :math:`A_1` is following :math:`A_2`.
 Then, the formula simplifies to
 
 .. math::
