@@ -7,7 +7,7 @@ Criticality Metrics for Automated Vehicles
 Introduction
 ~~~~~~~~~~~~
 
-This page depicts the main results of the publication [Westhofen2022]_ and provides descriptions and evaluations of criticality metrics for automated vehicles.
+This page depicts the main results of the publication [Westhofen2023]_ and provides descriptions and evaluations of criticality metrics for automated vehicles.
 
 The descriptions and assessments arose from a systematic suitability analysis, which is described in detail in the reference.
 It considers multiple properties that were deemed relevant for a broad albeit abstract set of applications the authors have observed criticality metrics being used in.
@@ -30,7 +30,7 @@ Select a metric to open its page; variants without a page of their own lead to t
 .. linked-figure:: _figures/metric-relations.svg
   :alt: Relations between the criticality metrics, with a link to the page of each metric
 
-  Interrelations of the criticality metrics, adapted from Figure 5 of [Westhofen2022]_.
+  Interrelations of the criticality metrics, adapted from Figure 5 of [Westhofen2023]_.
 
 Abbreviations
 ~~~~~~~~~~~~~
@@ -51,7 +51,7 @@ MM            Maneuver Model
 CA            Conflict Area
 ============  ==============================
 
-Details on the prediction models, including DMMs and one and two track models, are given in Section 5.1 of [Westhofen2022]_.
+Details on the prediction models, including DMMs and one and two track models, are given in Section 5.1 of [Westhofen2023]_.
 
 Symbols
 ~~~~~~~
@@ -103,7 +103,7 @@ Symbol                                Meaning
 Property Definitions
 ~~~~~~~~~~~~~~~~~~~~
 
-Each metric is assessed with respect to the following properties, which are defined in detail in Section 4.1 of [Westhofen2022]_:
+Each metric is assessed with respect to the following properties, which are defined in detail in Section 4.1 of [Westhofen2023]_:
 
 .. list-table::
   :header-rows: 1
