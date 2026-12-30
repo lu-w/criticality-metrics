@@ -53,7 +53,7 @@ High, as jerk outcome is often in accordance with a change in criticality [Bagda
 Validity
 ~~~~~~~~
 
-Low for run-time applications, as jerk makes criticality only measurable on reaction, but high for a-posteriori analysis under the assumption of drivers reacting to critical events [Bagdadi2013]_; for validation studies on jerk, see :doc:`LongJ</jerk-scale/LongJ>`
+Low for run-time applications, as jerk makes criticality only measurable on reaction, but potentially high for a-posteriori analysis under the assumption of drivers reacting to critical events [Bagdadi2013]_; for validation studies on jerk, see :doc:`LongJ</jerk-scale/LongJ>`
 
 Sensitivity
 ~~~~~~~~~~~
