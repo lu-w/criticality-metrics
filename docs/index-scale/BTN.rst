@@ -35,7 +35,7 @@ Road vehicles (automated and human)
 Scenario type
 ~~~~~~~~~~~~~
 
-Same as :math:`a_{\mathit{long,min}}`
+Same as :math:`a_{\mathit{long,req}}`
 
 Inputs
 ~~~~~~

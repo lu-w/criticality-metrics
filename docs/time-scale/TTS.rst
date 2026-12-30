@@ -53,7 +53,7 @@ High for two-actor scenes, medium for more actors when TTS is evaluated under a 
 Sensitivity
 ~~~~~~~~~~~
 
-High for non-humans, as steering is often optimal for threat mitigation than braking [Adams1994]_; medium for humans as steering maneuvers are seldomly preferred [Adams1994]_
+High for non-humans, as steering is often better for threat mitigation than braking [Adams1994]_; medium for humans as steering maneuvers are seldomly preferred [Adams1994]_
 
 Specificity
 ~~~~~~~~~~~
