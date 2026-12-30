@@ -41,7 +41,7 @@ Depends on definition of models
 Inputs
 ~~~~~~
 
-Static and dynamic objects as well as their state, estimated bounding boxes, inputs of the two track model for the ego and of the one track model for other vehicles (see Section 5.1 of [Westhofen2022]_)
+Static and dynamic objects as well as their state, estimated bounding boxes, inputs of the two track model for the ego and of the one track model for other vehicles (see Section 5.1 of [Westhofen2023]_)
 
 Output scale
 ~~~~~~~~~~~~
