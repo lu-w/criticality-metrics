@@ -1,6 +1,6 @@
 # Criticality Metrics for Automated Driving
 
-A knowledge base on criticality metrics for automated vehicles. 
+A knowledge base on criticality metrics for automated driving. 
 Supplementary material to [1].
 
 Find the compiled documents at http://purl.org/criticality-metrics.
