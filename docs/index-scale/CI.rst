@@ -4,7 +4,7 @@ Conflict Index (CI)
 Description
 -----------
 
-The conflict index enhances the PET metric with a collision probability estimation as well as a severity factor [Alhajyaseen2015]_.
+The conflict index enhances the :doc:`PET</time-scale/PET>` metric with a collision probability estimation as well as a severity factor [Alhajyaseen2015]_.
 For this, the estimated kinetic energy that would have been released assuming a hypothetical collision between :math:`A_1` and :math:`A_2` at their states when entering (:math:`A_2`) resp. exiting (:math:`A_1`) the conflict area is estimated:
 
 .. math::

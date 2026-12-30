@@ -16,7 +16,7 @@ A variety of the TTC, called Modified Time To Collision (MTTC), is extended unde
 
 For car following scenarios and from the point of view of a distinguished actor, the TTC delivers a quality estimate on the temporal proximity to a collision that is induced by a maneuver of an actors, e.g. by a braking maneuvers of a lead vehicle. 
 Its validity is however greatly reduced for most DMMs within intersection scenarios as well as, if not meaningfully aggregated over actors, in multi actor scenes.
-Furthermore, the resulting time still needs to be interpreted w.r.t. the abilities and environment of :math:`A_1`, either by using appropriate target values or composed metrics such as TTM. 
+Furthermore, the resulting time still needs to be interpreted w.r.t. the abilities and environment of :math:`A_1`, either by using appropriate target values or composed metrics such as :doc:`TTM<TTM>`. 
 
 
 .. _time-to-accident:
@@ -28,7 +28,7 @@ One possible aggregate of the TTC to the scenario level is the Time To Accident 
 
 with :math:`t_{\mathit{evasive}}` being the first time where an evasive maneuver is performed [Johnsson2018]_.
 Such aggregations over time can increase the TTC's validity when used for a retrospective assessment. 
-Further information is given when discussing the other two time aggregates of TTC in this work, TET and TIT.
+Further information is given when discussing the other two time aggregates of TTC in this work, :doc:`TET<TET>` and :doc:`TIT<TIT>`.
 
 Properties
 ----------

@@ -4,7 +4,7 @@ Time To React (TTR)
 Description
 -----------
 
-The TTR metric [Hillenbrand2006]_ [Tamke2011]_ approximates the latest time until a reaction is required by aggregating the maximum TTM metric over a predefined set of maneuvers :math:`M`, i.e.
+The TTR metric [Hillenbrand2006]_ [Tamke2011]_ approximates the latest time until a reaction is required by aggregating the maximum :doc:`TTM<TTM>` metric over a predefined set of maneuvers :math:`M`, i.e.
 
 .. math::
 		\mathit{TTR}(A_1,A_2,t) = \max_{m \in M} \mathit{TTM}(A_1,A_2,t,m)\,.

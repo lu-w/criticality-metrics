@@ -4,7 +4,7 @@ Predictive Encroachment Time (PrET)
 Description
 -----------
 
-Here, we summarize the various predictive versions of the PET.
+Here, we summarize the various predictive versions of the :doc:`PET<PET>`.
 The PrET [Neurohr2021]_ is the anticipated PET relative to an intersection point as predicted by the employed DMM, hence
 
 .. math::
