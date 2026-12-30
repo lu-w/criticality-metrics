@@ -69,7 +69,7 @@ Medium, the nominal nature of the metric's scale can lead to fluctuations if veh
 Validity
 ~~~~~~~~
 
-High, depending mainly on the validity of the safe distance definition of the scenario (e.g. highways or unstructured roads) [Chai2019]_ and on suitable parameter values [Westhofen2026]_. Varying road surfaces and slopes are not considered [Koopman2019]_. With calibrated parameters, RSS increased the safety of a simulated ACC in car following [Xu2021]_ and cut-in scenarios [Liu2021]_.
+High, depending mainly on the validity of the safe distance definition of the scenario (e.g. highways or unstructured roads) [Chai2019]_ and on suitable parameter values [Westhofen2026]_. The original version does not explicitly consider varying road surfaces and slopes, but they can be covered by separate parameter values for each driving condition [Koopman2019]_. With calibrated parameters, RSS increased the safety of a simulated ACC in car following [Xu2021]_ and cut-in scenarios [Liu2021]_.
 
 Sensitivity
 ~~~~~~~~~~~
