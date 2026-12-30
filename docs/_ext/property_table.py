@@ -49,6 +49,11 @@ FILTERS = [
         ("any", "Any scenario", r"^Any( scenario)?(,|$)"),
         ("other", "Other", r"^(Depends|Mainly|Mostly|RSS|Any (involving|for whose|scenario for))"),
     ]),
+    ("prediction", "Prediction model", "Prediction model", [
+        ("none", "None", r"^None"),
+        # Delta-v has no prediction model if used a-posteriori, and one otherwise.
+        ("yes", "Yes", r"^(?!None)|Otherwise:"),
+    ]),
     ("mode", "Time mode", "Prediction model", [
         # PRI refers to the TTZ, which has linear time.
         ("linear", "Linear time", r"(?<!e\.g\. )[Ll]inear time|^Same as TTZ"),
