@@ -1,0 +1,262 @@
+% Relations between the criticality metrics, shown on the start page.
+%
+% Source of Figure 5 in "Criticality Metrics for Automated Driving: A Review and
+% Suitability Analysis of the State of the Art" (https://arxiv.org/abs/2108.02403).
+% The links lead to the pages of this website instead of the sections of the paper.
+%
+% After a change, run "make figure" to update metric-relations.svg.
+\documentclass[dvisvgm,border=2pt]{standalone}
+
+\usepackage{amsmath}
+\usepackage{newtxtext,newtxmath}
+\usepackage{tikz}
+\usetikzlibrary{arrows,shapes,positioning,matrix,fit,decorations.pathmorphing,patterns}
+
+\makeatletter
+% Empty matrix cells get an invisible node, so that all cells can be referenced
+\tikzset{empty node/.style={draw=none,fill=none}}
+\def\tikz@lib@matrix@empty@cell{\iftikz@lib@matrix@empty\node[name=\tikzmatrixname-\the\pgfmatrixcurrentrow-\the\pgfmatrixcurrentcolumn,empty node]{};\fi}
+
+% \definemetric{key}{abbreviation}{full name}{page of this website}
+\newcommand{\definemetric}[4]{%
+	\@namedef{metric@short@#1}{#2}%
+	\@namedef{metric@name@#1}{#3}%
+	\@namedef{metric@page@#1}{#4}}
+% \acs{key} prints the abbreviation without a link
+\newcommand{\acs}[1]{\@nameuse{metric@short@#1}}
+% \metric{key} prints the abbreviation and links the whole box around it to the page,
+% \metric*{key} links only the abbreviation. An invisible rectangle enlarges the clickable area.
+\newdimen\metric@width
+\newdimen\metric@area
+\newcommand{\metric}{\@ifstar{\metric@link{0pt}{4}{12}}{\metric@link{1.33cm}{7}{14}}}
+\newcommand{\metric@link}[4]{%
+	\settowidth{\metric@width}{\acs{#4}}%
+	\metric@area=#1\relax
+	\ifdim\metric@area<\metric@width \metric@area=\metric@width \fi
+	\special{dvisvgm:raw <a href="page:\@nameuse{metric@page@#4}"><title>\@nameuse{metric@name@#4}</title>}%
+	\hbox to 0pt{\kern.5\metric@width \kern-.5\metric@area
+		\special{dvisvgm:raw <rect x="{?x}" y="{?y}" width="\strip@pt\metric@area" height="#3" transform="translate(0,-\the\numexpr#2+3\relax)" fill="none" pointer-events="all"/>}\hss}%
+	\mbox{\acs{#4}}%
+	\special{dvisvgm:raw </a>}}
+\makeatother
+
+\definemetric{CS}{CS}{Conflict Severity}{velocity-scale/CS}
+\definemetric{TTA}{TTA}{Time To Accident}{time-scale/TTC}
+\definemetric{TET}{TET}{Time Exposed TTC}{time-scale/TET}
+\definemetric{TIT}{TIT}{Time Integrated TTC}{time-scale/TIT}
+\definemetric{PTTC}{PTTC}{Potential Time to Collision}{time-scale/PTTC}
+\definemetric{MTTC}{MTTC}{Modified Time To Collision}{time-scale/TTC}
+\definemetric{CrI}{CrI}{Crash Index}{time-scale/TTC}
+\definemetric{TTR}{TTR}{Time To React}{time-scale/TTR}
+\definemetric{DeltaV}{$\Delta v$}{Delta-v}{velocity-scale/DeltaV}
+\definemetric{TTO}{TTO}{Time To Object}{time-scale/TTZ}
+\definemetric{TTC}{TTC}{Time To Collision}{time-scale/TTC}
+\definemetric{TTM}{TTM}{Time To Maneuver}{time-scale/TTM}
+\definemetric{TTZ}{TTZ}{Time To Zebra}{time-scale/TTZ}
+\definemetric{WTTC}{WTTC}{Worst Time To Collision}{time-scale/WTTC}
+\definemetric{TTCE}{TTCE}{Time To Closest Encounter}{time-scale/TTCE}
+\definemetric{TTB}{TTB}{Time To Brake}{time-scale/TTB}
+\definemetric{TTK}{TTK}{Time To Kickdown}{time-scale/TTK}
+\definemetric{TTS}{TTS}{Time To Steer}{time-scale/TTS}
+\definemetric{PRI}{PRI}{Pedestrian Risk Index}{index-scale/PRI}
+\definemetric{AM}{AM}{Accident Metric}{index-scale/AM}
+\definemetric{DST}{DST}{Deceleration to Safety Time}{acceleration-scale/DST}
+\definemetric{DCE}{DCE}{Distance of Closest Encounter}{distance-scale/DCE}
+\definemetric{DSSM}{DSSM}{Deceleration-based Surrogate Safety Measure}{index-scale/BTN}
+\definemetric{AGS}{AGS}{Accepted Gap Size}{distance-scale/AGS}
+\definemetric{SOI}{SOI}{Space Occupancy Index}{index-scale/SOI}
+\definemetric{CI}{CI}{Conflict Index}{index-scale/CI}
+\definemetric{ACI}{ACI}{Aggregated Crash Index}{index-scale/ACI}
+\definemetric{alongreq}{${a}_{\mathit{long,req}}$}{Required Longitudinal Acceleration}{acceleration-scale/alongreq}
+\definemetric{BTN}{BTN}{Brake Threat Number}{index-scale/BTN}
+\definemetric{PSD}{PSD}{Proportion of Stopping Distance}{distance-scale/PSD}
+\definemetric{MSD}{MSD}{Minimum Stopping Distance}{distance-scale/PSD}
+\definemetric{DRAC}{DRAC}{Deceleration Rate to Avoid Crash}{acceleration-scale/alongreq}
+\definemetric{areq}{${a}_{\mathit{req}}$}{Required Acceleration}{acceleration-scale/areq}
+\definemetric{alatreq}{${a}_{\mathit{lat,req}}$}{Required Lateral Acceleration}{acceleration-scale/alatreq}
+\definemetric{STN}{STN}{Steer Threat Number}{index-scale/STN}
+\definemetric{RSS-DS}{RSS-DS}{Responsibility Sensitive Safety Dangerous Situation}{index-scale/RSS-DS}
+\definemetric{TCI}{TCI}{Trajectory Criticality Index}{index-scale/TCI}
+\definemetric{CPI}{CPI}{Crash Potential Index}{index-scale/CPI}
+\definemetric{longj}{LongJ}{Longitudinal Jerk}{jerk-scale/LongJ}
+\definemetric{latj}{LatJ}{Lateral Jerk}{jerk-scale/LatJ}
+\definemetric{SDI}{SDI}{Stopping Distance Index}{index-scale/RSS-DS}
+\definemetric{PICUD}{PICUD}{Potential Index for Collision with Urgent Deceleration}{index-scale/RSS-DS}
+\definemetric{IAPE}{IAPE}{Initially Attempted Post Encroachment Time}{time-scale/PET}
+\definemetric{THW}{THW}{Time Headway}{time-scale/THW}
+\definemetric{HW}{HW}{Headway}{distance-scale/HW}
+\definemetric{PF}{PF}{Potential Functions as Superposition of Scoring Functions}{potential-scale/PF}
+\definemetric{SP}{SP}{Safety Potential}{potential-scale/SP}
+\definemetric{PET}{PET}{Post Encroachment Time}{time-scale/PET}
+\definemetric{TA}{TA}{Time Advantage}{time-scale/PrET}
+\definemetric{PrET}{PrET}{Predictive Encroachment Time}{time-scale/PrET}
+\definemetric{P-SMH}{P-SMH}{Collision Probability via Scoring Multiple Hypotheses}{probability-scale/P-SMH}
+\definemetric{P-MC}{P-MC}{Collision Probability via Monte Carlo}{probability-scale/P-MC}
+\definemetric{ET}{ET}{Encroachment Time}{time-scale/ET}
+\definemetric{GT}{GT}{Gap Time}{time-scale/PET}
+\definemetric{SPrET}{SPrET}{Scaled Predictive Encroachment Time}{time-scale/PrET}
+\definemetric{P-SRS}{P-SRS}{Collision Probability via Stochastic Reachable Sets}{probability-scale/P-SRS}
+% Not a metric
+\definemetric{DMM}{DMM}{Dynamic Motion Model}{}
+
+\begin{document}
+\sloppy
+\begin{tikzpicture}
+	\tikzset{A-uses-B/.style={-*,thick}}
+	\tikzset{A-aggs-B/.style={-o,thick}}
+	\tikzset{A-is-conc-of-B/.style={-latex,thick}}
+	\tikzset{A-has-conc-model-of-B/.style={-latex,decorate,decoration={zigzag,amplitude=.8},thick}}
+	\tikzset{A-analog-B/.style={to reversed-to reversed,thick}}
+	\tikzset{A-similar-B/.style={<->,thick}}
+	\tikzset{scene/.style={rectangle,draw}}
+	\tikzset{scenario/.style={rounded rectangle,draw}}
+	\tikzset{scenescenario/.style={rounded rectangle, rounded rectangle east arc=none, draw}}
+	\tikzset{noprediction/.style={pattern=crosshatch dots,pattern color=black!30}}
+	
+	\matrix(m)[
+	matrix of nodes, nodes in empty cells, column sep=10mm, row sep=19mm, align=center,
+	nodes={rectangle, draw, text width=1.1cm, anchor=center}
+	]{
+|[scenario]|\metric{CS}&|[scenario]|\metric{TTA}&|[scenario]|\metric{TET}&|[scenario]|\metric{TIT}&|[scene]|\metric{PTTC}&|[scene]|\metric{MTTC}&|[scene]|\metric{CrI}&|[scene]|\metric{TTR}\\
+|[scenescenario,noprediction]|\metric{DeltaV}&|[scene]|\metric{TTO}&|[scene]|\metric{TTC}&&&&&|[scene]|\metric{TTM}\\	
+&|[scene]|\metric{TTZ}&&|[scene]|\metric{WTTC}&|[scene]|\metric{TTCE}&|[scene]|\metric{TTB}&|[scene]|\metric{TTK}&|[scene]|\metric{TTS}\\
+& |[scenario]|\metric{PRI}&|[scenario,noprediction]|\metric{AM}&|[scene]|\metric{DST}&|[scene]|\metric{DCE}&|[scene]|\metric{DSSM}&|[scene]|\metric{AGS}&|[scenario,noprediction]|\metric{SOI}\\
+|[scenario,noprediction]|\metric{CI}& |[scene]|\metric{ACI}&&&|[scene]|\metric{alongreq}&|[scene]|\metric{BTN}&|[scene]|\metric{PSD}&|[scene]|\metric{MSD}\\
+&|[scene]|\metric{DRAC}&|[scene]|\metric{areq}&&|[scene]|\metric{alatreq}&|[scene]|\metric{STN}&|[scene]|\metric{RSS-DS}&\\
+&|[scene]|\metric{TCI}&|[scenario]|\metric{CPI}&&|[scene,noprediction]|\metric{longj}&|[scene,noprediction]|\metric{latj}&|[scene]|\metric{SDI}&|[scene]|\metric{PICUD}\\
+&|[scenario]|\metric{IAPE}&&&|[scene]|\metric{THW}&|[scene,noprediction]|\metric{HW}&|[scene,noprediction]|\metric{PF}&|[scene]|\metric{SP}\\
+|[scenario,noprediction]|\metric{PET}&|[scene]|\metric{TA}&|[scene]|\metric{PrET}&|[scene]|\metric{P-SMH}&|[scene]|\metric{P-MC}&&&\\
+|[scenario,noprediction]|\metric{ET}&|[scenario]|\metric{GT}&|[scene]|\metric{SPrET}&|[scene]|\metric{P-SRS}&&&&\\
+	};
+
+	\matrix(key)[matrix of nodes, nodes={anchor=west}, row sep=0mm, below right=0.5cm and 0.45cm of m-8-5,font=\scriptsize]{
+		\node[inner sep=0,outer sep=0] (a1) {$A$}; \node[right=4mm of a1,inner sep=0,outer sep=0] (b1) {$B$}; \draw [A-uses-B] (a1) to[] node[] {} (b1);				& {\hspace{1mm} $A$ uses $B$ in its calculation}							\\
+		\node[inner sep=0,outer sep=0] (a1) {$A$}; \node[right=4mm of a1,inner sep=0,outer sep=0] (b1) {$B$}; \draw [A-aggs-B] (a1) to[] node[] {} (b1);				& {\hspace{1mm} $A$ aggregates $B$}								\\
+		\node[inner sep=0,outer sep=0] (a1) {$A$}; \node[right=4mm of a1,inner sep=0,outer sep=0] (b1) {$B$}; \draw [A-is-conc-of-B] (a1) to[] node[] {} (b1);			& {\hspace{1mm} $A$ is a concretization of the metric $B$}					\\
+		\node[inner sep=0,outer sep=0] (a1) {$A$}; \node[right=4mm of a1,inner sep=0,outer sep=0] (b1) {$B$}; \draw [A-has-conc-model-of-B] (a1) to[] node[] {} (b1);	& {\hspace{1mm} $A$ has a concretization of the prediction model of $B$}	\\
+		\node[inner sep=0,outer sep=0] (a1) {$A$}; \node[right=4mm of a1,inner sep=0,outer sep=0] (b1) {$B$}; \draw [A-analog-B] (a1) to[] node[] {} (b1);				& {\hspace{1mm} $A$ and $B$ are defined analogously}						\\
+		\node[inner sep=0,outer sep=0] (a1) {$A$}; \node[right=4mm of a1,inner sep=0,outer sep=0] (b1) {$B$}; \draw [A-similar-B] (a1) to[] node[] {} (b1);				& {\hspace{1mm} $A$ and $B$ have a semantical similarity}					\\
+		\node[inner sep=0,outer sep=0] (a1) {$A$}; \node[right=4mm of a1,inner sep=0,outer sep=0] (b1) {$B$}; \draw [-,dashed] (a1) to[] node[] {} (b1);				& {\hspace{1mm} $A$ and $B$ are weakly related with one of the above}		\\
+		\node[scene] {$M$}; & {Scene level criticality metric $M$} \\
+		\node[scenario] {$M$}; & {Scenario level criticality metric $M$} \\
+		\node[noprediction] {$M$}; & {Criticality metric $M$ that does not use a prediction model} \\
+	};
+	\node[draw=black!75, inner sep=0pt, fit=(key)] {};
+	\node[color=black!75, below left=0.1cm and 0.1cm of key.north east] {\textbf{Key}};
+	
+	\node[fit=(m-8-3)(m-8-4),rectangle,draw,text height=0.2cm] (thwspecial) {\scriptsize\metric*{THW}, cons. vel. \acs{DMM} for follower};
+	\node[fit=(m-5-3)(m-5-4),rectangle,draw,text height=0.2cm] (areqspecial) {\scriptsize\metric*{alongreq}, cons. vel. \acs{DMM} for other};
+	
+	\draw [A-uses-B] (m-1-1) to[] node[node font=\scriptsize, above, text width=35mm,align=center,yshift=0.2cm] {uses \acs{TTA} to predict \acs{DeltaV} at collision time} (m-1-2);
+	\draw [A-uses-B] (m-1-1) to[] node[node font=\scriptsize, right, text width=12mm] {\acs{DeltaV} difference of $t_\mathit{evasive}$ and collision time} (m-2-1);
+	
+	\draw [A-aggs-B] (m-1-2) to[] node[node font=\scriptsize,sloped, below,xshift=-2mm] {\acs{TTC} at $t_\mathit{evasive}$} (m-2-3);
+	
+	\draw [A-aggs-B] (m-1-3) to[] node[node font=\scriptsize,left,text width=6mm,align=right]{time \acs{TTC} is below $\tau$} (m-2-3);
+	
+	\draw [A-aggs-B] (m-1-4) to[] node[node font=\scriptsize,sloped,above,text width=22mm]{difference between \acs{TTC} and $\tau$ over time} (m-2-3);
+	
+	\draw [A-has-conc-model-of-B] (m-1-5) to[] node[node font=\scriptsize,sloped,above,text width=35mm,align=center]{cons. vel. of follower, cons. decel. of leader} (m-2-3);
+	
+	\draw [A-has-conc-model-of-B] (m-1-6) to[] node[node font=\scriptsize,sloped,above,text width=70mm,align=center]{different acceleration combinations} (m-2-3);
+	
+	\draw [A-aggs-B] (m-1-8) to[] node[node font=\scriptsize,right,text width=10mm,align=left]{max. over set of maneuvers} (m-2-8);
+	
+	\draw [A-uses-B] (m-1-7) to[] node[node font=\scriptsize, text width=20mm, above, align=center,yshift=2mm] {multiplication with severity surrogate} (m-1-6);
+	
+	
+	\draw [A-uses-B] (m-2-8) to[] node[node font=\scriptsize, above, align=center] {\acs{TTC} is an upper bound of \acs{TTM}} (m-2-3);
+	
+	\draw [A-is-conc-of-B] (m-2-3) to[] node[node font=\scriptsize, above, align=center,text width=12mm] {object is an actor} (m-2-2);
+	\draw [A-is-conc-of-B] (m-2-3) to[] node[node font=\scriptsize, above, align=center,sloped] {\acs{DCE} being 0} (m-3-5);
+	\draw [A-uses-B] (m-2-3) to[] node[node font=\scriptsize, text width=12mm,align=left,right,yshift=-10mm]{time until \acs{AM} is 1} (m-4-3);
+	
+	
+	\draw [A-is-conc-of-B] (m-3-2) to[] node[node font=\scriptsize, text width=12mm,align=left,right]{object is a pedestrian crossing} (m-2-2);
+	
+	\draw [A-uses-B] (m-3-4) to[] node[node font=\scriptsize, text width=35mm,align=center,below,sloped]{minimum \acs{TTC} in a branching-time \acs{DMM}} (m-2-3);
+	
+	\draw [A-uses-B] (m-3-5) to[] node[node font=\scriptsize, text width=17mm,align=left,right]{time until distance is minimal} (m-4-5);
+	
+	\draw [A-is-conc-of-B] (m-3-6) to[] node[node font=\scriptsize,align=center,above,sloped]{maneuver is brake} (m-2-8);
+	\draw [A-is-conc-of-B] (m-3-7) to[] node[node font=\scriptsize,align=center,above,sloped,xshift=-2mm]{maneuver is kickdown} (m-2-8);
+	\draw [A-is-conc-of-B] (m-3-8) to[] node[node font=\scriptsize,align=left,right,text width=12mm]{maneuver is steer} (m-2-8);
+	
+	
+	\draw [A-aggs-B] (m-4-2) to[] node[node font=\scriptsize,right,text width=9mm,align=left]{integration over time of \acs{TTZ} and stopping time difference} (m-3-2);
+	
+	\draw [A-is-conc-of-B] (m-4-6) to[] node[node font=\scriptsize,right,text width=14mm,align=left]{emergency brake of leader, estimation of follower's reaction time} (m-5-6);
+	
+	\draw [A-similar-B,dashed] (m-4-7) to[] node[node font=\scriptsize,align=center,above,text width=15mm]{influencing factors} (m-4-8);
+	
+	\draw [A-uses-B,dashed] (m-4-8) to[] node[node font=\scriptsize,align=left,right,text width=12mm]{definition of personal space can be based on \acs{MSD}} (m-5-8);
+	
+	
+	\draw [A-uses-B] (m-5-1) to[] node[node font=\scriptsize,align=left,right,text width=12mm]{$\Delta K_e$ in numerator depends on \acs{DeltaV}} (m-2-1);
+	\draw [A-uses-B] (m-5-1) to[] node[node font=\scriptsize,align=left,right,text width=12mm]{denominator is an exponential of \acs{PET}} (m-9-1);
+	
+	\draw [A-uses-B] (m-5-2.north east) to[] node[node font=\scriptsize,align=center,below left,xshift=1mm,sloped,text width=45mm]{decision tree condition} (m-2-3);
+	\draw [A-uses-B] (m-5-2.south east) to[] node[node font=\scriptsize,align=center,above,xshift=-1mm,sloped,text width=45mm]{decision tree condition} (m-6-3);
+	
+	\draw [A-is-conc-of-B] (m-5-4.north)+(0,1.05mm) to[] node[node font=\scriptsize,align=left,right,text width=12mm]{safety time being 0} (m-4-4);
+	
+	\draw [A-has-conc-model-of-B] (areqspecial) to[] (m-5-5);
+	
+	\draw [A-analog-B] (m-5-5) to[] node[node font=\scriptsize,right,text width=7mm,align=left]{lat. and long. acceleration} (m-6-5);
+	
+	\draw [A-uses-B] (m-5-6) to[] node[node font=\scriptsize,align=center,below,text width=10mm]{\acs{alongreq} is numerator of \acs{BTN}} (m-5-5);
+	\draw [A-analog-B] (m-5-6) to[] node[node font=\scriptsize,right,text width=7mm,align=left]{lat. and long. acceleration} (m-6-6);
+	
+	\draw [A-similar-B,dashed] (m-5-6) to[] node[node font=\scriptsize,align=center,below,text width=13mm]{ratios comparing against $a_\mathit{min}$} (m-5-7);
+	
+	\draw [A-uses-B] (m-5-7) to[] node[node font=\scriptsize,align=center,below,text width=17mm]{compares against \acs{MSD}} (m-5-8);
+	
+	
+	\draw [A-analog-B] (m-6-2) to[] node[node font=\scriptsize,align=center,above,text width=10mm]{same concept} (m-6-3);
+	
+	\draw [A-aggs-B] (m-6-3.east) to[] node[node font=\scriptsize,align=center,above]{} (m-5-5);
+	\draw [A-aggs-B] (m-6-3) to[] node[node font=\scriptsize,align=center,above,text width=20mm,xshift=-1mm]{minimum of absolute values} (m-6-5);
+	
+	\draw [A-uses-B] (m-6-6) to[] node[node font=\scriptsize,align=center,below,text width=10mm]{\acs{alatreq} is numerator of \acs{STN}} (m-6-5);
+	
+	
+	\draw [A-uses-B] (m-7-2) to[] node[node font=\scriptsize,align=center,below,sloped]{uses in optimization} (m-6-3);
+	
+	\draw [A-aggs-B] (m-7-3) to[] node[node font=\scriptsize,align=left,right,text width=15mm]{probability of threshold exceedance over time} (m-6-3);
+	
+	\draw [A-analog-B] (m-7-5) to[] node[node font=\scriptsize,align=center,below,text width=10mm]{lat. and long. jerk} (m-7-6);
+	
+	\draw [A-similar-B,dashed] (m-6-7) to[] node[node font=\scriptsize,align=right,left,text width=12mm]{different models for estimating $d_\mathit{safe}$} (m-7-7);
+	
+	
+	\draw [A-uses-B,dashed] (m-8-2) to[] node[node font=\scriptsize,align=center,below,sloped,text width=25mm,xshift=2mm]{state of turn vehicle measured as in \acs{PET}} (m-9-1.east);
+	\draw [A-has-conc-model-of-B,dashed] (m-8-2) to[] node[node font=\scriptsize,align=center,above,sloped,text width=25mm,xshift=2mm]{predicting state of through vehicle with const. vel. \acs{DMM}} (m-9-3);
+	
+	\draw [A-is-conc-of-B] (thwspecial) to[] node[node font=\scriptsize,align=center,above,text width=25mm,yshift=2mm]{conflict area is bounding box of leader} (m-8-2);
+	
+	\draw [A-has-conc-model-of-B] (thwspecial) to[] (m-8-5);
+	\draw [A-uses-B] (m-8-5) to[] node[node font=\scriptsize,align=center,above,text width=25mm,yshift=2mm]{time until \acs{HW} is closed by follower} (m-8-6);
+	
+	\draw [A-uses-B] (m-7-7) to[] node[node font=\scriptsize,align=center,above,text width=12mm]{checks \acs{PICUD} $< 0$} (m-7-8);
+	
+	\draw [A-uses-B] (m-7-8) to[] node[node font=\scriptsize,align=left,right,text width=12mm]{difference of \acs{MSD}s for leader and follower} (m-5-8);
+	
+	
+	\draw [A-similar-B,dashed] (m-9-1) to[] node[node font=\scriptsize,align=left,right,text width=11mm]{$t_\mathit{exit}$ of left turn vehicle compared to another time point} (m-10-1);
+	
+	\draw [A-has-conc-model-of-B] (m-9-2) to[] node[node font=\scriptsize,align=center,below,text width=12mm]{constant velocity \acs{DMM}} (m-9-3);
+	
+	\draw [A-similar-B,dashed] (m-9-4) to[] node[node font=\scriptsize,align=center,below,text width=15mm,yshift=-3mm,xshift=-5mm]{collision probability estimation} (m-9-5);
+	
+	\draw [A-similar-B,dashed] (m-8-7) to[] node[node font=\scriptsize,align=center,above,text width=15mm]{based on potential functions} (m-8-8);
+	
+	\draw [A-uses-B,dashed] (m-10-2) to[] node[node font=\scriptsize,align=center,above,sloped,text width=25mm,xshift=2mm]{state of turn vehicle measured as in \acs{PET}} (m-9-1.east);
+	
+	\draw [A-has-conc-model-of-B,dashed] (m-10-2) to[] node[node font=\scriptsize,align=center,below,sloped,text width=25mm]{predicting state of through vehicle with const. vel.\\ \acs{DMM}} (m-9-3);
+	
+	\draw [A-uses-B] (m-10-3) to[] node[node font=\scriptsize,align=left,right,text width=15mm]{adding scaling factor for prediction uncertainty} (m-9-3);
+	
+	\draw [A-similar-B,dashed] (m-10-4) to[] (m-9-4);
+	\draw [A-similar-B,dashed] (m-10-4) to[] (m-9-5);
+\end{tikzpicture}
+\end{document}

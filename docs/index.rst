@@ -22,6 +22,17 @@ The :ref:`properties <property-definitions>` are briefly defined below.
   The original content of this website was created manually and curated extensively by the authors, without any involvement of AI-based tools.
   AI-based tools are used for maintaining the website, but every change is manually verified by one of the authors.
 
+Relations between the Metrics
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+The figure shows how the metrics build on each other.
+Select a metric to open its page; variants without a page of their own lead to the metric they are described with.
+
+.. linked-figure:: _figures/metric-relations.svg
+  :alt: Relations between the criticality metrics, with a link to the page of each metric
+
+  Interrelations of the criticality metrics, adapted from Figure 5 of [Westhofen2022]_.
+
 Abbreviations
 ~~~~~~~~~~~~~
 
