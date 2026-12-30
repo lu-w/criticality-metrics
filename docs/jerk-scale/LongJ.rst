@@ -29,7 +29,7 @@ Yes
 Target values
 ~~~~~~~~~~~~~
 
-1.29 g/s (reference driver) [UNECE157]_, 1.42 g/s (AEB) [UNECE157]_, 1.0 g/s (critical braking, as peak-to-peak jerk, i.e. the difference between the lowest and highest jerk during a braking maneuver) [Bagdadi2013b]_, upper bounds for the negative jerk of an ACC, as average over 1 s [ISO15622]_: 5 m/s³ (below 5 m/s) and 2.5 m/s³ (above 20 m/s)
+1.29 g/s (reference driver) [UNECE157]_, 1.42 g/s (AEB) [UNECE157]_, as maximum jerk difference during a braking maneuver: 1.0 g/s (critical braking) [Bagdadi2013b]_ and 1.5 g/s (serious conflicts) [Bagdadi2013c]_, upper bounds for the negative jerk of an ACC, as average over 1 s [ISO15622]_: 5 m/s³ (below 5 m/s) and 2.5 m/s³ (above 20 m/s)
 
 Subject type
 ~~~~~~~~~~~~
@@ -59,7 +59,7 @@ High, as jerk outcome is often in accordance with a change in criticality [Bagda
 Validity
 ~~~~~~~~
 
-Low for run-time applications, as jerk makes criticality only measurable on reaction, but potentially high for a-posteriori analysis under the assumption of drivers reacting to critical events [Bagdadi2013]_. As of 2018, a review found no validation studies for deceleration-based indicators, including jerk [Johnsson2018]_, but individual studies provide some evidence. In naturalistic driving data, the peak-to-peak jerk reached 1.0 g/s in 86 % of manually identified near-crashes with evasive braking, but uncritical situations were not examined [Bagdadi2013b]_. For motorcycle conflicts at an intersection, jerk-based indicators agreed better with an expert-based severity ranking than the TTC [Tageldin2015]_.
+Low for run-time applications, as jerk makes criticality only measurable on reaction, but potentially high for a-posteriori analysis under the assumption of drivers reacting to critical events [Bagdadi2013]_. As of 2018, a review found no validation studies for deceleration-based indicators, including jerk [Johnsson2018]_, but individual studies provide some evidence. In naturalistic driving data, the maximum jerk difference during braking reached 1.0 g/s in 86 % of manually identified near-crashes with evasive braking, but uncritical situations were not examined [Bagdadi2013b]_. For motorcycle conflicts at an intersection, jerk-based indicators agreed better with an expert-based severity ranking than the TTC [Tageldin2015]_.
 
 Sensitivity
 ~~~~~~~~~~~
