@@ -60,8 +60,8 @@ Symbol                                Meaning
 :math:`p_O(t)`                        position of object :math:`O` at time :math:`t`
 :math:`p_i(t)`                        position of actor :math:`i` at time :math:`t`
 :math:`p_{i,m}(t,t')`                 position of actor :math:`i` at time :math:`t` when conducting maneuver :math:`m` at time :math:`t'`
-:math:`d(p_1(t),p_2(t))`              euclidean distance of :math:`p_1(t)` and :math:`p_2(t)`
-:math:`\dot{d}(p_1(t),p_2(t))`        derivative of euclidean distance :math:`d`
+:math:`d(p_1(t),p_2(t))`              Euclidean distance of :math:`p_1(t)` and :math:`p_2(t)`
+:math:`\dot{d}(p_1(t),p_2(t))`        derivative of Euclidean distance :math:`d`
 :math:`v_i(t)`                        velocity of actor :math:`i` at time :math:`t`
 :math:`a_i(t)`                        acceleration of actor :math:`i` at time :math:`t`
 :math:`a_{i,\mathit{min}}(t)`         minimal available acceleration of actor :math:`i` at time :math:`t`
@@ -83,7 +83,7 @@ Symbol                                Meaning
 :math:`I_{iz}`                        moment of inertia of actor :math:`i`
 :math:`\delta_{if}`                   front steering angle at the tires of actor :math:`i`
 :math:`\tau`                          target value
-:math:`\|\cdot\|_2`                   the euclidean norm
+:math:`\|\cdot\|_2`                   the Euclidean norm
 :math:`\nu_{\mathit{long}}`           longitudinal component of a vector :math:`\nu`
 :math:`\nu_{\mathit{lat}}`            lateral component of a vector :math:`\nu`
 ====================================  ===================================================================================================
