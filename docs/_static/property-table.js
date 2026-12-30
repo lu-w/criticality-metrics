@@ -3,11 +3,7 @@ for (const form of document.querySelectorAll("form.property-filters")) {
   const rows = [...document.querySelectorAll("table.property-table > tbody > tr")];
   const filters = [...form.querySelectorAll("select")];
 
-  const matches = (row, filter) =>
-    !filter.value ||
-    row.classList.contains(filter.value) ||
-    // Metrics for any scenario are also suitable for each specific scenario type.
-    (filter.name === "scenario" && filter.value !== "scenario-other" && row.classList.contains("scenario-any"));
+  const matches = (row, filter) => !filter.value || row.classList.contains(filter.value);
 
   const update = () => {
     for (const row of rows) {

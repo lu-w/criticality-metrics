@@ -33,28 +33,25 @@ SENTENCE_END = re.compile(r"(?<!e\.g)(?<!i\.e)(?<!w\.r\.t)(?<!cf)(?<!resp)(?<!al
 
 # Each filter has a name, a label, a property, and its groups. A group has a name, a label,
 # and a pattern that is searched in the text of the property. A metric can be in several groups.
+# A group without a label is not offered as an option.
 FILTERS = [
     ("runtime", "Run-time capability", "Run-time capability", [
         ("yes", "Yes", r"^Yes(?!, (but|with))"),
         ("restricted", "With restrictions", r"^(Yes, (but|with)|Depends|Theoretically)"),
         ("no", "No", r"^No"),
     ]),
-    ("scenario", "Scenario type", "Scenario type", [
-        ("following", "Car following", r"[Cc]ar following"),
-        ("conflict-area", "Conflict area", r"conflict area"),
-        # BTN and STN refer to the required acceleration, which has this scenario type.
-        ("intersecting", "Intersecting predicted paths", r"^(Intersecting|Same as)"),
-        ("overlapping", "Overlapping predicted trajectories", r"^Overlapping"),
-        ("crossing", "Pedestrian crossing", r"pedestrian crossing"),
-        ("any", "Any scenario", r"^Any( scenario)?(,|$)"),
-        ("other", "Other", r"^(Depends|Mainly|Mostly|RSS|Any (involving|for whose|scenario for))"),
+    ("prediction", "Prediction model", "Prediction model", [
+        ("none", "None", r"^None"),
+        # Delta-v has no prediction model if used a-posteriori, and one otherwise.
+        ("yes", "Yes", r"^(?!None)|Otherwise:"),
     ]),
     ("mode", "Time mode", "Prediction model", [
         # PRI refers to the TTZ, which has linear time.
         ("linear", "Linear time", r"(?<!e\.g\. )[Ll]inear time|^Same as TTZ"),
         ("branching", "Branching time", r"[Bb]ranching time"),
         ("depends", "Depends on another metric", r"Depends on (the underlying metric, e\.g\.|prediction model)"),
-        ("none", "No prediction", r"^None"),
+        # Not offered, as the filter for the prediction model already covers it.
+        ("none", None, r"^None"),
     ]),
 ]
 
@@ -129,6 +126,8 @@ class PropertyTableTransform(SphinxPostTransform):
             html.append('<label>{} <select name="{}">'.format(escape(label), name))
             html.append('<option value="">All</option>')
             for group, group_label, _ in groups:
+                if group_label is None:
+                    continue
                 html.append('<option value="{}-{}">{}</option>'.format(name, group, escape(group_label)))
             html.append("</select></label>")
         html.append('<button type="reset">Reset</button> <output></output></form>')
