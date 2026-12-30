@@ -7,20 +7,19 @@ Criticality Metrics for Automated Vehicles
 Introduction
 ~~~~~~~~~~~~
 
-This page is supplementary material to the publication [Westhofen2022]_ and provides descriptions and evaluations of criticality metrics for automated vehicles.
+This page depicts the main results of the publication [Westhofen2022]_ and provides descriptions and evaluations of criticality metrics for automated vehicles.
 
 The descriptions and assessments arose from a systematic suitability analysis, which is described in detail in the reference.
 It considers multiple properties that were deemed relevant for a broad albeit abstract set of applications the authors have observed criticality metrics being used in.
-Among others, we consider the metrics' target values, scenario types, specificities, and sensitivities.
-The :ref:`properties <property-definitions>` are briefly defined below.
+Among others, we consider the metrics' target values, scenario types, specificities, and sensitivity.
 
 .. note::
   Please note that when applying one or multiple of the described metrics in a practical, concrete setting, a detailed analysis of the specific application at hand is mandatory.
 
-.. admonition:: Use of AI-based tools
+.. admonition:: Use of LLMs
 
-  The original content of this website was created manually and curated extensively by the authors, without any involvement of AI-based tools.
-  AI-based tools are used for maintaining the website, but every change is manually verified by one of the authors.
+  The original content of this website was curated manually by the authors.
+  LLMs are now used to support website maintenance, but every change is verified by one of the authors.
 
 Relations between the Metrics
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
