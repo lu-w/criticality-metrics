@@ -1,0 +1,13 @@
+/* The boxes on the start page are next to each other if there is enough space. */
+.info-boxes {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(18rem, 100%), 1fr));
+  gap: 1rem;
+  margin: 1rem 0;
+}
+
+.info-boxes .admonition {
+  box-sizing: border-box;
+  width: 100%;
+  margin: 0;
+}

@@ -1,4 +1,4 @@
-"""Offers BibTeX files for the "How to cite" section of the start page.
+"""Offers BibTeX files for the "How to cite" box on the start page.
 
 The role :bibtex:`name.bib` shows a link that downloads a BibTeX file:
 
