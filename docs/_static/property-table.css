@@ -49,3 +49,23 @@ table.property-table > * > tr > :first-child {
 table.property-table > thead > tr > :first-child {
   z-index: 3;
 }
+
+.property-filters:not([hidden]) {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem 1.25rem;
+  margin: 0 0 0.75rem;
+  font-size: 0.875rem;
+}
+
+.property-filters select,
+.property-filters button {
+  max-width: 100%;
+  padding: 0.15rem 0.4rem;
+  border: 1px solid var(--color-foreground-border);
+  border-radius: 0.2rem;
+  background: var(--color-background-primary);
+  color: var(--color-foreground-primary);
+  font: inherit;
+}
