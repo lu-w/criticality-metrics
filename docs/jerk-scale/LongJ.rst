@@ -29,7 +29,7 @@ Yes
 Target values
 ~~~~~~~~~~~~~
 
-1.29 g/s (reference driver) [UNECE157]_, 1.42 g/s (AEB) [UNECE157]_, 1.0 g/s (peak-to-peak jerk, critical braking) [Bagdadi2013b]_, upper bounds for the negative jerk of an ACC, as average over 1 s [ISO15622]_: 5 m/s³ (below 5 m/s) and 2.5 m/s³ (above 20 m/s)
+1.29 g/s (reference driver) [UNECE157]_, 1.42 g/s (AEB) [UNECE157]_, 1.0 g/s (critical braking, as peak-to-peak jerk, i.e. the difference between the lowest and highest jerk during a braking maneuver) [Bagdadi2013b]_, upper bounds for the negative jerk of an ACC, as average over 1 s [ISO15622]_: 5 m/s³ (below 5 m/s) and 2.5 m/s³ (above 20 m/s)
 
 Subject type
 ~~~~~~~~~~~~
