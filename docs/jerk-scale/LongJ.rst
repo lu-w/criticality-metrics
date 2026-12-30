@@ -59,7 +59,7 @@ High, as jerk outcome is often in accordance with a change in criticality [Bagda
 Validity
 ~~~~~~~~
 
-Low for run-time applications, as jerk makes criticality only measurable on reaction, but high for a-posteriori analysis under the assumption of drivers being reacting to critical events [Bagdadi2013]_. In naturalistic driving data, a peak-to-peak jerk of at least 1.0 g/s detected 86 % of 637 near-crashes with evasive braking, compared to 54 % for a longitudinal deceleration of 0.6 g. The rate of false alarms could not be analyzed. The expected number of crashes of a driver increased by a factor of 1.1 with each critical jerk [Bagdadi2013b]_. A review from 2018 found no validation studies for deceleration-based indicators, which include jerk [Johnsson2018]_. For motorcycle conflicts at an intersection, jerk-based indicators were more consistent with an expert-based severity ranking than the TTC [Tageldin2015]_
+Low for run-time applications, as jerk makes criticality only measurable on reaction, but high for a-posteriori analysis under the assumption of drivers being reacting to critical events [Bagdadi2013]_. In naturalistic driving data, a peak-to-peak jerk of at least 1.0 g/s detected 86 % of the near-crashes with evasive braking, but the rate of false alarms could not be analyzed [Bagdadi2013b]_. For motorcycle conflicts at an intersection, jerk-based indicators agreed better with an expert-based severity ranking than the TTC [Tageldin2015]_.
 
 Sensitivity
 ~~~~~~~~~~~

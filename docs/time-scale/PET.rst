@@ -62,10 +62,8 @@ Validity
 
 According to Allen, 'conceptually sound descriptor', correlation with collision history was highest, but non-significant [Allen1978]_, possibly reduced if actor bypasses CA for collision avoidance (e.g. emergency braking before reaching CA). Several validation studies exist [Johnsson2018]_, with mixed results:
 
-- For opposing left turns at 18 signalized intersections in the United States, PET correlates well with the actual number of collisions only at low target values. For the share of PETs below the target value, the coefficient of determination :math:`R^2` is 0.61 for 1 s and 0.56 for 1.5 s. For target values of 2 s and above, the correlation is weak, with an :math:`R^2` of 0.17 for 2 s, 0.15 for 2.5 s, and 0.08 for 3 s [Peesapati2013]_.
-- For pedestrians and left-turning vehicles at eight intersections, no correlation with the estimated number of accidents was found [Lord1996]_.
-- For intersections with bicycle infrastructure, the PET did not agree with a literature-based safety ranking at any target value [Johnsson2021]_.
-- For bicyclists and turning motor vehicles at nine signalized intersections in Scandinavia, the number of PET occurrences below 3 to 5 s correlates with the expected number of crashes (:math:`R^2` of 0.73 to 0.76), but almost perfectly with the mere number of interactions (:math:`R^2` of 0.98 to 0.99). For a target value of 1 s, there is no correlation with crashes. Relative to the number of interactions, the PET disagreed with a crash model at any target value, and the authors consider it unsuitable under the tested conditions [Johnsson2021b]_.
+- Left turns: for opposing left turns, the PET correlates with the actual number of collisions for target values of 1 s and 1.5 s (:math:`R^2` of 0.61 and 0.56), but only weakly from 2 s on (:math:`R^2` of at most 0.17) [Peesapati2013]_. For pedestrians and left-turning vehicles, no correlation with the estimated number of accidents was found [Lord1996]_.
+- Bicyclists and turning motor vehicles: at any target value, the PET agreed neither with a safety ranking of intersections [Johnsson2021]_ nor with a crash model [Johnsson2021b]_.
 
 Sensitivity
 ~~~~~~~~~~~

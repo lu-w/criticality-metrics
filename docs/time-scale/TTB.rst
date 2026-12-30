@@ -48,7 +48,7 @@ High, under the assumption that collisions can be reliably predicted
 Validity
 ~~~~~~~~
 
-To the best of our knowledge, no validation studies exist [Westhofen2026]_. Potentially high for two-actor scenes, medium for more actors when TTB is evaluated under a fixed perspective, but can be increased by aggregating over all actors as at least for one of them, the TTB will be valid. Braking is a natural emergency reaction of humans; for AVs, maneuvers besides braking should be considered for an increased validity [Adams1994]_ [Westhofen2026]_
+No evidence, potentially high for two-actor scenes, medium for more actors when TTB is evaluated under a fixed perspective, but can be increased by aggregating over all actors as at least for one of them, the TTB will be valid. Braking is a natural emergency reaction of humans [Adams1994]_, but for AVs, other maneuvers should be considered as well [Westhofen2026]_.
 
 Sensitivity
 ~~~~~~~~~~~
