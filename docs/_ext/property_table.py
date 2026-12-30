@@ -40,16 +40,6 @@ FILTERS = [
         ("restricted", "With restrictions", r"^(Yes, (but|with)|Depends|Theoretically)"),
         ("no", "No", r"^No"),
     ]),
-    ("scenario", "Scenario type", "Scenario type", [
-        ("following", "Car following", r"[Cc]ar following"),
-        ("conflict-area", "Conflict area", r"conflict area"),
-        # BTN and STN refer to the required acceleration, which has this scenario type.
-        ("intersecting", "Intersecting predicted paths", r"^(Intersecting|Same as)"),
-        ("overlapping", "Overlapping predicted trajectories", r"^Overlapping"),
-        ("crossing", "Pedestrian crossing", r"pedestrian crossing"),
-        ("any", "Any scenario", r"^Any( scenario)?(,|$)"),
-        ("other", "Other", r"^(Depends|Mainly|Mostly|RSS|Any (involving|for whose|scenario for))"),
-    ]),
     ("prediction", "Prediction model", "Prediction model", [
         ("none", "None", r"^None"),
         # Delta-v has no prediction model if used a-posteriori, and one otherwise.
